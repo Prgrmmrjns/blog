@@ -87,13 +87,6 @@ export default {
     youtube: "Auf YouTube ansehen",
     spotify: "Auf Spotify hören",
     subscribe: "Abonnieren",
-    formatLabel: "So läuft eine Folge",
-    format: [
-      { key: "claim", title: "Die Behauptung", text: "Die Kernaussage des Papers in einem Satz, markiert." },
-      { key: "how", title: "Wie es funktioniert", text: "Die Methode Schritt für Schritt, in Blau." },
-      { key: "receipts", title: "Die Belege", text: "Die Abbildungen und Zahlen des Papers, geprüft." },
-      { key: "catch", title: "Der Haken", text: "Wo es an Grenzen stößt, mit Rotstift." },
-    ],
     episodesLabel: "Folgen",
     watch: "Ansehen",
     listen: "Hören",

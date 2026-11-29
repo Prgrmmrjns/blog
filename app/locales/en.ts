@@ -93,13 +93,6 @@ export default {
     youtube: "Watch on YouTube",
     spotify: "Listen on Spotify",
     subscribe: "Subscribe",
-    formatLabel: "How an episode works",
-    format: [
-      { key: "claim", title: "The claim", text: "The paper's main claim in one sentence, highlighted." },
-      { key: "how", title: "How it works", text: "The method drawn step by step, in blue." },
-      { key: "receipts", title: "The receipts", text: "The paper's own figures and numbers, checked." },
-      { key: "catch", title: "The catch", text: "Where it falls short, in red pen." },
-    ],
     episodesLabel: "Episodes",
     watch: "Watch",
     listen: "Listen",

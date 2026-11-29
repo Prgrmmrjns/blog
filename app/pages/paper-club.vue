@@ -1,20 +1,7 @@
 <script setup lang="ts">
 import { channel, episodes } from "~/data/paperClub";
 
-const { t, tm } = useLocale();
-const format = computed(() => tm<{ key: string; title: string; text: string }[]>("paperClub.format"));
-const tone: Record<string, string> = {
-  claim: "border-hi bg-hi/25 dark:bg-hi/10",
-  how: "border-teal bg-teal/10",
-  receipts: "border-check bg-check/10",
-  catch: "border-pen bg-pen/10",
-};
-const mark: Record<string, string> = {
-  claim: "bg-hi text-navy",
-  how: "bg-teal text-white",
-  receipts: "bg-check text-white",
-  catch: "bg-pen text-white",
-};
+const { t } = useLocale();
 
 useHead(() => ({
   title: t("paperClub.title"),
@@ -64,25 +51,7 @@ useHead(() => ({
       </div>
     </section>
 
-    <section class="desk-grid px-6 py-14">
-      <div class="mx-auto max-w-6xl">
-        <h2 class="text-2xl font-extrabold text-gray-900 dark:text-cream">{{ t("paperClub.formatLabel") }}</h2>
-        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div
-            v-for="(item, i) in format"
-            :key="item.key"
-            class="rounded-2xl border-l-4 bg-white p-5 shadow-sm dark:bg-[#161E31]"
-            :class="tone[item.key]"
-          >
-            <span class="inline-flex h-7 w-7 items-center justify-center rounded-full text-sm font-black" :class="mark[item.key]">{{ i + 1 }}</span>
-            <h3 class="mt-3 text-lg font-bold text-gray-900 dark:text-cream">{{ item.title }}</h3>
-            <p class="mt-1 text-sm leading-relaxed text-gray-600 dark:text-cream/65">{{ item.text }}</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="px-6 pb-24 pt-4">
+    <section class="desk-grid px-6 pb-24 pt-14">
       <div class="mx-auto max-w-6xl">
         <h2 class="text-2xl font-extrabold text-gray-900 dark:text-cream">{{ t("paperClub.episodesLabel") }}</h2>
         <div class="mt-6 grid gap-8 lg:grid-cols-2">
