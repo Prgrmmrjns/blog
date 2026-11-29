@@ -59,7 +59,7 @@ function submitVote() {
 
 <template>
   <section
-    class="not-prose my-12 overflow-hidden rounded-3xl border border-teal/20 bg-gradient-to-br from-teal/5 via-white to-mint/10 p-6 shadow-lg dark:border-mint/20 dark:from-teal/10 dark:via-[#141414] dark:to-mint/5 sm:p-8"
+    class="not-prose my-12 overflow-hidden rounded-3xl border border-teal/20 bg-gradient-to-br from-teal/5 via-white to-mint/10 p-6 shadow-lg dark:border-mint/20 dark:from-teal/10 dark:via-[#141B2C] dark:to-mint/5 sm:p-8"
     aria-labelledby="ml-model-survey-title"
   >
     <div class="mb-6 flex flex-wrap items-start justify-between gap-4">
@@ -82,7 +82,7 @@ function submitVote() {
       </div>
     </div>
 
-    <div v-if="!hasVoted" class="mb-8 rounded-2xl border border-gray-200 bg-white/80 p-5 dark:border-white/10 dark:bg-[#1a1a1a]/80">
+    <div v-if="!hasVoted" class="mb-8 rounded-2xl border border-gray-200 bg-white/80 p-5 dark:border-white/10 dark:bg-[#1A2234]/80">
       <div class="grid gap-2 sm:grid-cols-2">
         <button
           v-for="model in models"

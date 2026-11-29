@@ -88,7 +88,7 @@ function handleStackClick() {
         <!-- Book 2 -->
         <g class="book book-2">
           <rect x="6" y="8" width="30" height="187" rx="2" fill="#7ADAA5" />
-          <text x="21" y="102" text-anchor="middle" fill="#0e0e0e" font-size="7" transform="rotate(-90 21 102)">SCIENCE</text>
+          <text x="21" y="102" text-anchor="middle" fill="#0E1320" font-size="7" transform="rotate(-90 21 102)">SCIENCE</text>
         </g>
 
         <!-- Book 1 (top, pulls out) -->

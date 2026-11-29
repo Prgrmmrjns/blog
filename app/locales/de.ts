@@ -1,9 +1,9 @@
 export default {
   meta: {
-    siteTitle: "Jonas Wolber — Wissenschaft, KI, Programmierung, Medizin, Gesundheit & Fitness",
+    siteTitle: "Jonas Wolber — Biomedizinische KI, der Paper Club & der Blog",
     siteDescription:
-      "Neugier ist alles, was du brauchst. Persönlicher Blog über Wissenschaft, KI, Programmierung, Medizin, Gesundheit und Fitness. Doktorand in Computational Biomedicine an der RWTH Aachen.",
-    footer: "Jonas Wolber · Neugier ist alles, was du brauchst.",
+      "Curiosity is All You Need. Jonas Wolber, Doktorand in Computational Biomedicine an der RWTH Aachen: The Biomedical AI Paper Club auf YouTube und Spotify und ein Blog über Wissenschaft, KI, Medizin und Gesundheit.",
+    footer: "Jonas Wolber · Curiosity is All You Need.",
     homeAria: "Jonas Wolber Startseite",
     toggleDark: "Dunkelmodus umschalten",
     lightMode: "Heller Modus",
@@ -13,22 +13,20 @@ export default {
   },
   nav: {
     blog: "Blog",
-    freelancing: "Freelancing",
+    paperClub: "Paper Club",
     about: "Über mich",
     contact: "Kontakt",
   },
   home: {
-    tagline: "Wissenschaft · KI · Programmierung · Medizin · Gesundheit & Fitness",
-    motto: "Neugier ist alles, was du brauchst.",
+    tagline: "Biomedizinische KI · Wissenschaft · Medizin · Gesundheit",
+    motto: "Curiosity is All You Need.",
     subtitle: "Doktorand in Computational Biomedicine · RWTH Aachen",
+    lead: "Ich lese neue Papers an der Schnittstelle von KI und Medizin, laut: auf meinem Kanal The Biomedical AI Paper Club und in längeren Beiträgen hier.",
+    ctaWatch: "Zum Paper Club",
+    ctaRead: "Zum Blog",
+    latestEpisode: "Neueste Folge",
     latestPosts: "Neueste Beiträge",
-    freelanceLabel: "Freelancing",
-    freelanceTitle: "Deployment, Automatisierung, Wissenssysteme.",
-    freelanceLead:
-      "Das habe ich in Firmen und mit Forschenden gemacht: KI, die wirklich läuft, die wiederkehrenden Schritte weg, und Notizen, die eine Person wiederfindet. Das erste Gespräch ist kostenlos.",
-    freelanceCta: "Zehn Fälle",
-    freelanceLinkedin: "Auf LinkedIn schreiben",
-    freelanceContact: "Kontaktseite",
+    allPosts: "Alle Beiträge",
   },
   blog: {
     title: "Blog",
@@ -76,118 +74,32 @@ export default {
     beyondP2:
       "Wohltätigkeit ist mir sehr wichtig — Gutes zu tun für andere Menschen, auch für Menschen, die ich nie kennenlernen werde. Ich versuche, im Alltag großzügig zu sein, nicht nur durch die Forschung. Außerdem habe ich einige sehr coole Startup-Ideen im Hinterkopf; vielleicht gründe ich eines Tages tatsächlich eines.",
     hobbies: ["Fußball", "Laufen", "Schach", "Vegan", "Christlich", "Wohltätigkeit", "Reisen", "Sprachen"],
+    channel: "The Biomedical AI Paper Club",
+    channelText: "Außerdem betreibe ich einen Kanal, auf dem ich pro Folge ein neues Paper an der Schnittstelle von KI und Medizin lese, auf YouTube und Spotify.",
+    channelCta: "Zum Paper Club",
   },
-  freelancing: {
-    title: "Freelancing — Jonas Wolber",
-    metaDescription:
-      "KI-Deployment, Automatisierung und persönliche Wissenssysteme für Firmen und Forschende. Zehn Fälle. Das erste Gespräch ist kostenlos.",
-    label: "Freelancing",
-    heading: "Zehn Fälle",
-    intro:
-      "KI-Deployment, Automatisierung und persönliche Wissenssysteme. Das habe ich in Firmen und für Forschende gemacht. Das erste Gespräch ist kostenlos.",
-    openCase: "Öffnen",
-    readWorkflow: "Ablauf",
-    back: "Alle Fälle",
-    workflow: "Ablauf",
-    github: "GitHub",
-    live: "Live-App",
-    contactLabel: "Ein Gespräch, kostenlos",
-    contactText: "Schreib auf LinkedIn, oder nutze die Kontaktseite. Dieselben Kanäle, die ich schon habe.",
-    linkedin: "Auf LinkedIn schreiben",
-    contactPage: "Kontaktseite",
-    cases: {
-      belegcheck: {
-        title: "Belegcheck",
-        text: "Rechnungs-PDFs: die Beträge, die Steuer und was noch offen ist.",
-        steps: [
-          "Eine Lieferantenrechnung als PDF im Browser öffnen.",
-          "Die Seite liest Lieferant, Netto, Steuer, Brutto, Fälligkeit und die Positionen.",
-          "Sie markiert eine Steuer, die nicht zur Summe passt, eine unbezahlte Rechnung nach dem Fälligkeitsdatum und eine Position, die nur teilweise gedeckt ist.",
-          "Eine Position als bezahlt zu markieren lässt die Rechnung teilweise offen, bis der Rest bezahlt ist.",
-        ],
-      },
-      obsidian: {
-        title: "Obsidian-Vault-Anbindung",
-        text: "Ein Vault, der an die Arbeit drumherum angeschlossen ist, damit die Notizen dort bleiben, wo der Tag schon stattfindet.",
-        steps: [
-          "Vault Talk auf einen Obsidian-Vault zeigen, den du schon hast.",
-          "Eine Frage sprechen oder tippen. Die Antwort kommt aus diesen Notizen.",
-          "Das Modell ist Mistral, Ollama oder LM Studio. Die Notizen bleiben im Vault.",
-        ],
-      },
-      website: {
-        title: "Website erstellen",
-        text: "Eine Seite, die zur Arbeit passt, gebaut und online.",
-        steps: [
-          "Von den Seiten und dem Text ausgehen, die es schon gibt.",
-          "Eine kleine Seite bauen: das Angebot, ein Beleg und wie man schreibt.",
-          "Auf einen Host legen, den du schon nutzt, mit einem Kontaktweg, der dich erreicht.",
-        ],
-      },
-      excel: {
-        title: "Excel-Automatisierung",
-        text: "Tabellen, die sich selbst prüfen und die Zahlen weitertragen.",
-        steps: [
-          "Die Arbeitsmappe nehmen, die Leute schon ausfüllen.",
-          "Die wiederkehrende Säuberung skripten: Typen, Duplikate und dieselben Spalten jede Woche.",
-          "Das Ergebnis als Tabelle zurückschreiben, die sich öffnen lässt.",
-        ],
-      },
-      images: {
-        title: "Bildverarbeitung",
-        text: "Bilder zuschneiden, trennen und säubern, als ein Schritt im Ablauf.",
-        steps: [
-          "Einen Ordner mit Fotos oder Scans hineinlegen.",
-          "Größe, Ausschnitt und Dateiname auf das bringen, was die Seite oder die Druckerei erwartet.",
-          "Die Originale behalten. Die bearbeiteten Dateien daneben schreiben.",
-        ],
-      },
-      inbox: {
-        title: "Posteingang und E-Mail-Automatisierung",
-        text: "Post sortiert und in das nächste Nützliche verwandelt, statt in einen weiteren Stapel.",
-        steps: [
-          "Das Postfach anbinden, das du schon liest.",
-          "Neue Post nach Absender und Anliegen sortieren und eine kurze Antwort entwerfen, wo sich die Anfrage wiederholt.",
-          "Unklares im Posteingang lassen, damit du es selbst schickst.",
-        ],
-      },
-      meetings: {
-        title: "Besprechungsnotizen zu Aufgaben",
-        text: "Ein Gespräch, das als Aufgaben zurückbleibt, nicht als Transkript, das niemand öffnet.",
-        steps: [
-          "Die Notizen oder das Transkript aus dem Gespräch einfügen.",
-          "Entscheidungen, Zuständige und Daten herausziehen.",
-          "Daraus eine Aufgabenliste machen, die sich ablegen lässt.",
-        ],
-      },
-      chatbot: {
-        title: "Chatbot auf einer bestehenden Seite",
-        text: "Ein Chat auf einer Seite, die es schon gibt, und der aus dieser Seite antwortet.",
-        steps: [
-          "Die öffentlichen Seiten der Website lesen, die es schon gibt.",
-          "Einen kleinen Chat ergänzen, der nur aus diesem Text antwortet.",
-          "Alles, was er nicht beantworten kann, an den Kontaktweg schicken.",
-        ],
-      },
-      search: {
-        title: "Suche über Firmendokumente",
-        text: "Suche, die beim Absatz landet, nicht nur beim Dateinamen.",
-        steps: [
-          "Die Suche auf die Ordner mit PDFs und Dokumenten zeigen, die das Team schon hat.",
-          "In normaler Sprache fragen. Jedes Ergebnis zitiert die Datei, aus der es kommt.",
-          "Die Dateien dort lassen, wo sie sind.",
-        ],
-      },
-      papers: {
-        title: "Workflow für Forschungsarbeiten",
-        text: "Vom PDF zu Notizen, Zitaten und der nächsten Frage.",
-        steps: [
-          "Ein Paper-PDF auf die Leseliste legen.",
-          "Eine kurze Notiz behalten: die Frage, die Methode, das Ergebnis und was es ändert.",
-          "Die Notiz mit dem Projekt verknüpfen, zu dem sie gehört.",
-        ],
-      },
-    },
+  paperClub: {
+    title: "The Biomedical AI Paper Club — Jonas Wolber",
+    metaDescription: "Pro Folge ein neues Paper an der Schnittstelle von KI und Medizin: die Behauptung, wie es funktioniert, die Belege und der Haken. Auf YouTube und Spotify.",
+    label: "YouTube · Spotify",
+    name: "The Biomedical AI Paper Club",
+    lead: "Jede Folge nimmt sich ein frisches Paper an der Schnittstelle von KI und Medizin vor und liest es genau: was es behauptet, wie es funktioniert, was die Zahlen zeigen und wo es an Grenzen stößt.",
+    youtube: "Auf YouTube ansehen",
+    spotify: "Auf Spotify hören",
+    subscribe: "Abonnieren",
+    formatLabel: "So läuft eine Folge",
+    format: [
+      { key: "claim", title: "Die Behauptung", text: "Die Kernaussage des Papers in einem Satz, markiert." },
+      { key: "how", title: "Wie es funktioniert", text: "Die Methode Schritt für Schritt, in Blau." },
+      { key: "receipts", title: "Die Belege", text: "Die Abbildungen und Zahlen des Papers, geprüft." },
+      { key: "catch", title: "Der Haken", text: "Wo es an Grenzen stößt, mit Rotstift." },
+    ],
+    episodesLabel: "Folgen",
+    watch: "Ansehen",
+    listen: "Hören",
+    play: "Folge abspielen",
+    privacyNote: "Das Video wird erst beim Abspielen von YouTube geladen.",
+    paper: "Paper",
   },
   contact: {
     title: "Kontakt — Jonas Wolber",
@@ -208,6 +120,16 @@ export default {
     sent: "Gesendet. Ich habe sie.",
     sendError: "Das ist nicht angekommen. Nochmal versuchen, oder LinkedIn.",
     links: [
+      {
+        label: "YouTube",
+        desc: "The Biomedical AI Paper Club, Videofolgen",
+        tag: "Kanal",
+      },
+      {
+        label: "Spotify",
+        desc: "Dieselben Folgen als Podcast",
+        tag: "Podcast",
+      },
       {
         label: "LinkedIn",
         desc: "Professionelle Nachrichten & Zusammenarbeit",
@@ -245,8 +167,6 @@ export default {
     submitError: "Kommentar konnte nicht gepostet werden",
   },
   heroes: {
-    coffeeHint: "Tasse hovern ☕",
-    coffeeActive: "Forschung passiert",
     boostHint: "hovern zum Boosten",
     boostActive: "Ensemble wird stärker",
     healthHint: "Mahlzeit-Foto hovern",

@@ -7,10 +7,10 @@ export const locales: { code: Locale; label: string; flag: string }[] = [
 
 export default {
   meta: {
-    siteTitle: "Jonas Wolber — Science, AI, Programming, Medicine, Health & Fitness",
+    siteTitle: "Jonas Wolber — Biomedical AI, the Paper Club & the blog",
     siteDescription:
-      "Curiosity is all you need. Personal blog on science, AI, programming, medicine, health and fitness. Doctoral student in Computational Biomedicine at RWTH Aachen.",
-    footer: "Jonas Wolber · Curiosity is all you need.",
+      "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: The Biomedical AI Paper Club on YouTube and Spotify, and a blog on science, AI, medicine and health.",
+    footer: "Jonas Wolber · Curiosity is All You Need.",
     homeAria: "Jonas Wolber home",
     toggleDark: "Toggle dark mode",
     lightMode: "Light mode",
@@ -20,22 +20,20 @@ export default {
   },
   nav: {
     blog: "Blog",
-    freelancing: "Freelancing",
+    paperClub: "Paper Club",
     about: "About",
     contact: "Contact",
   },
   home: {
-    tagline: "Science · AI · Programming · Medicine · Health & Fitness",
-    motto: "Curiosity is all you need.",
-    subtitle: "Doctoral student in Computational Biomedicine · RWTH Aachen",
+    tagline: "Biomedical AI · Science · Medicine · Health",
+    motto: "Curiosity is All You Need.",
+    subtitle: "Doctoral researcher in Computational Biomedicine · RWTH Aachen",
+    lead: "I read new papers at the crossroads of AI and medicine, out loud: on my channel, The Biomedical AI Paper Club, and in longer posts here.",
+    ctaWatch: "Watch the Paper Club",
+    ctaRead: "Read the blog",
+    latestEpisode: "Latest episode",
     latestPosts: "Latest posts",
-    freelanceLabel: "Freelancing",
-    freelanceTitle: "Deployment, automation, and knowledge systems.",
-    freelanceLead:
-      "I have done this in companies and with researchers: AI that is actually deployed, the repetitive steps taken out, and notes a person can find again. The first call is free.",
-    freelanceCta: "Ten cases",
-    freelanceLinkedin: "Write on LinkedIn",
-    freelanceContact: "Contact page",
+    allPosts: "All posts",
   },
   blog: {
     title: "Blog",
@@ -82,118 +80,32 @@ export default {
     beyondP2:
       "Charity matters deeply to me — doing good for other people, including people I will never meet. I try to show up with generosity in everyday life, not only through research. I also have some very cool startup ideas in the back of my mind; maybe one day I will actually found one.",
     hobbies: ["Football", "Running", "Chess", "Vegan", "Christian", "Charity", "Travel", "Languages"],
+    channel: "The Biomedical AI Paper Club",
+    channelText: "I also run a channel where I read one new paper at the crossroads of AI and medicine per episode, on YouTube and Spotify.",
+    channelCta: "To the Paper Club",
   },
-  freelancing: {
-    title: "Freelancing — Jonas Wolber",
-    metaDescription:
-      "AI deployment, automation, and personal knowledge systems for companies and researchers. Ten cases. The first call is free.",
-    label: "Freelancing",
-    heading: "Ten cases",
-    intro:
-      "AI deployment, automation, and personal knowledge systems. I have done this in company settings and for researchers. The first call is free.",
-    openCase: "Open",
-    readWorkflow: "Workflow",
-    back: "All cases",
-    workflow: "Workflow",
-    github: "GitHub",
-    live: "Live app",
-    contactLabel: "A call, free of charge",
-    contactText: "Write on LinkedIn, or use the contact page. Same channels I already use.",
-    linkedin: "Write on LinkedIn",
-    contactPage: "Contact page",
-    cases: {
-      belegcheck: {
-        title: "Belegcheck",
-        text: "Invoice PDFs: the amounts, the tax, and what is still unpaid.",
-        steps: [
-          "Open a supplier invoice PDF in the browser.",
-          "The page reads the vendor, the net, the tax, the gross, the due date, and the lines.",
-          "It flags a tax that does not match the total, an unpaid invoice past its due date, and a line that is only partly covered.",
-          "Marking one line paid leaves the invoice partial until the rest is paid.",
-        ],
-      },
-      obsidian: {
-        title: "Obsidian vault integration",
-        text: "A vault wired into the work around it, so the notes stay where the day already happens.",
-        steps: [
-          "Point Vault Talk at an Obsidian vault you already have.",
-          "Speak or type a question. The answer comes from those notes.",
-          "The model is Mistral, Ollama, or LM Studio. The notes stay in the vault.",
-        ],
-      },
-      website: {
-        title: "Website creation",
-        text: "A site shaped around the work, built and put online.",
-        steps: [
-          "Start from the pages and the copy that already exist.",
-          "Build a small site that states the offer, one proof, and how to write.",
-          "Put it on a host you already use, with a contact path that reaches you.",
-        ],
-      },
-      excel: {
-        title: "Excel automation",
-        text: "Sheets that check themselves and carry the numbers forward.",
-        steps: [
-          "Take the workbook people already fill in.",
-          "Script the repeated cleanup: types, duplicates, and the same columns every week.",
-          "Write the result back as a sheet they can open.",
-        ],
-      },
-      images: {
-        title: "Image processing",
-        text: "Pictures cropped, split, and cleaned as one step in a workflow.",
-        steps: [
-          "Drop in a folder of photos or scans.",
-          "Resize, crop, and rename to the sizes the site or the print shop expects.",
-          "Keep the originals. Write the processed files beside them.",
-        ],
-      },
-      inbox: {
-        title: "Inbox and email automation",
-        text: "Mail sorted and turned into the next useful thing, instead of another pile.",
-        steps: [
-          "Connect the mailbox you already read.",
-          "Sort new mail by sender and intent, and draft a short reply where the request repeats.",
-          "Leave anything unclear in the inbox for you to send.",
-        ],
-      },
-      meetings: {
-        title: "Meeting notes into tasks",
-        text: "A conversation that leaves as tasks, not as a transcript nobody opens.",
-        steps: [
-          "Paste the notes or the transcript from the call.",
-          "Pull out the decisions, the owners, and the dates.",
-          "Turn those into a task list you can file.",
-        ],
-      },
-      chatbot: {
-        title: "Chatbot on an existing site",
-        text: "A chat docked on a site that already exists, answering from that site.",
-        steps: [
-          "Read the public pages of the site you already have.",
-          "Add a small chat that answers only from that copy.",
-          "Send anything it cannot answer to the contact path.",
-        ],
-      },
-      search: {
-        title: "Search across company documents",
-        text: "Search that lands on the paragraph, not only the file name.",
-        steps: [
-          "Point search at the folders of PDFs and docs the team already keeps.",
-          "Ask in plain language. Each result quotes the file it came from.",
-          "Leave the files where they are.",
-        ],
-      },
-      papers: {
-        title: "Research paper workflow",
-        text: "From a PDF to notes, citations, and the next question.",
-        steps: [
-          "Drop a paper PDF onto the reading list.",
-          "Keep a short note: the question, the method, the result, and what it changes.",
-          "Link that note to the project it belongs to.",
-        ],
-      },
-    },
+  paperClub: {
+    title: "The Biomedical AI Paper Club — Jonas Wolber",
+    metaDescription: "One new paper at the crossroads of AI and medicine per episode: the claim, how it works, the receipts and the catch. On YouTube and Spotify.",
+    label: "YouTube · Spotify",
+    name: "The Biomedical AI Paper Club",
+    lead: "Each episode takes one fresh paper at the crossroads of AI and medicine and reads it closely: what it claims, how it works, what the numbers show, and where it falls short.",
+    youtube: "Watch on YouTube",
+    spotify: "Listen on Spotify",
+    subscribe: "Subscribe",
+    formatLabel: "How an episode works",
+    format: [
+      { key: "claim", title: "The claim", text: "The paper's main claim in one sentence, highlighted." },
+      { key: "how", title: "How it works", text: "The method drawn step by step, in blue." },
+      { key: "receipts", title: "The receipts", text: "The paper's own figures and numbers, checked." },
+      { key: "catch", title: "The catch", text: "Where it falls short, in red pen." },
+    ],
+    episodesLabel: "Episodes",
+    watch: "Watch",
+    listen: "Listen",
+    play: "Play the episode",
+    privacyNote: "The video loads from YouTube when you press play.",
+    paper: "Paper",
   },
   contact: {
     title: "Contact — Jonas Wolber",
@@ -214,6 +126,16 @@ export default {
     sent: "Sent. I have it.",
     sendError: "That did not go through. Try again, or use LinkedIn.",
     links: [
+      {
+        label: "YouTube",
+        desc: "The Biomedical AI Paper Club, video episodes",
+        tag: "Channel",
+      },
+      {
+        label: "Spotify",
+        desc: "The same episodes as a podcast",
+        tag: "Podcast",
+      },
       {
         label: "LinkedIn",
         desc: "Professional messages & collaboration",
@@ -251,8 +173,6 @@ export default {
     submitError: "Failed to post comment",
   },
   heroes: {
-    coffeeHint: "hover the cup ☕",
-    coffeeActive: "research happens",
     boostHint: "hover to boost",
     boostActive: "ensemble grows stronger",
     healthHint: "hover the meal photo",

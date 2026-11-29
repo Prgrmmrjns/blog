@@ -32,11 +32,11 @@
     />
     <path
       d="M8 28.5h20"
-      stroke="#E1AA36"
+      stroke="#D1342F"
       stroke-width="1.5"
       stroke-linecap="round"
       opacity="0.85"
     />
-    <circle cx="28" cy="8" r="2" fill="#E1AA36" />
+    <circle cx="28" cy="8" r="2" fill="#FFE45C" stroke="#D1342F" stroke-width="1" />
   </svg>
 </template>

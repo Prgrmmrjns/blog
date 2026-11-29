@@ -65,7 +65,7 @@ function handleMealClick() {
       <!-- CGM monitor -->
       <g transform="translate(250, 50)">
         <rect x="0" y="0" width="200" height="140" rx="10" fill="#1a202c" />
-        <rect x="8" y="8" width="184" height="100" rx="4" fill="#0e0e0e" />
+        <rect x="8" y="8" width="184" height="100" rx="4" fill="#0E1320" />
         <text x="14" y="22" fill="#7ADAA5" font-size="8" font-family="monospace">CGM · mmol/L</text>
 
         <!-- Baseline glucose -->
@@ -116,7 +116,7 @@ function handleMealClick() {
         <circle cx="82" cy="88" r="11" fill="#E1AA36" class="food-item" />
         <ellipse cx="72" cy="108" rx="16" ry="8" fill="#7ADAA5" class="food-item" />
         <!-- Camera notch -->
-        <rect x="60" y="4" width="30" height="5" rx="2.5" fill="#0e0e0e" />
+        <rect x="60" y="4" width="30" height="5" rx="2.5" fill="#0E1320" />
 
         <!-- Scan overlay -->
         <g class="scan-overlay" opacity="0">

@@ -79,7 +79,7 @@ onMounted(fetchComments);
     </h2>
 
     <!-- Comment form -->
-    <form class="mb-14 rounded-2xl border border-gray-200 bg-gray-50 p-8 dark:border-white/10 dark:bg-[#161616]/50" @submit.prevent="submitComment">
+    <form class="mb-14 rounded-2xl border border-gray-200 bg-gray-50 p-8 dark:border-white/10 dark:bg-[#161E31]/50" @submit.prevent="submitComment">
       <div class="space-y-6">
         <div>
           <label for="author-name" class="mb-2 block text-sm font-medium text-gray-700 dark:text-cream/70">
@@ -90,7 +90,7 @@ onMounted(fetchComments);
             v-model="authorName"
             type="text"
             :placeholder="t('comments.namePlaceholder')"
-            class="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder-gray-500 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 dark:border-white/20 dark:bg-[#1a1a1a] dark:text-cream dark:placeholder-cream/40 dark:focus:border-mint/50 dark:focus:ring-mint/30"
+            class="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder-gray-500 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 dark:border-white/20 dark:bg-[#1A2234] dark:text-cream dark:placeholder-cream/40 dark:focus:border-mint/50 dark:focus:ring-mint/30"
           />
         </div>
         <div>
@@ -103,7 +103,7 @@ onMounted(fetchComments);
             rows="5"
             required
             :placeholder="t('comments.commentPlaceholder')"
-            class="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder-gray-500 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 dark:border-white/20 dark:bg-[#1a1a1a] dark:text-cream dark:placeholder-cream/40 dark:focus:border-mint/50 dark:focus:ring-mint/30"
+            class="w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder-gray-500 focus:border-teal focus:outline-none focus:ring-2 focus:ring-teal/30 dark:border-white/20 dark:bg-[#1A2234] dark:text-cream dark:placeholder-cream/40 dark:focus:border-mint/50 dark:focus:ring-mint/30"
           />
         </div>
         <p v-if="submitError" class="text-sm text-red-400">
@@ -126,14 +126,14 @@ onMounted(fetchComments);
     <p v-else-if="error" class="text-red-400">
       {{ error }}
     </p>
-    <div v-else-if="comments.length === 0" class="rounded-2xl border border-gray-200 bg-gray-50 px-12 py-16 text-center text-base text-gray-600 dark:border-white/10 dark:bg-[#161616]/50 dark:text-cream/50">
+    <div v-else-if="comments.length === 0" class="rounded-2xl border border-gray-200 bg-gray-50 px-12 py-16 text-center text-base text-gray-600 dark:border-white/10 dark:bg-[#161E31]/50 dark:text-cream/50">
       {{ t("comments.empty") }}
     </div>
     <ul v-else class="space-y-8">
       <li
         v-for="c in comments"
         :key="c.id"
-        class="rounded-2xl border border-gray-200 bg-white p-8 shadow-md transition-shadow hover:shadow-lg dark:border-white/10 dark:bg-[#161616] dark:shadow-none dark:hover:border-white/20"
+        class="rounded-2xl border border-gray-200 bg-white p-8 shadow-md transition-shadow hover:shadow-lg dark:border-white/10 dark:bg-[#161E31] dark:shadow-none dark:hover:border-white/20"
       >
         <div class="mb-4 flex items-center gap-4">
           <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-teal/20 text-lg font-bold text-teal dark:bg-mint/20 dark:text-mint">

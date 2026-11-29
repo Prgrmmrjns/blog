@@ -24,10 +24,10 @@ function navigateHard(path: string) {
 <template>
   <a
     :href="to"
-    class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-500 hover:scale-[1.01] hover:shadow-xl dark:bg-[#161616] dark:shadow-none dark:hover:shadow-[0_20px_60px_-10px_rgba(122,218,165,0.15)]"
+    class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-500 hover:scale-[1.01] hover:shadow-xl dark:bg-[#161E31] dark:shadow-none dark:hover:shadow-[0_20px_60px_-10px_rgba(255,228,92,0.15)]"
     @click.prevent="navigateHard(to)"
   >
-    <div class="relative aspect-[16/9] shrink-0 overflow-hidden bg-[#f5f3eb] dark:bg-[#121212]">
+    <div class="relative aspect-[16/9] shrink-0 overflow-hidden bg-[#F3EDE0] dark:bg-[#121A2B]">
       <BlogPostHero :slug="slug" compact />
     </div>
 

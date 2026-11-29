@@ -29,7 +29,7 @@ function select(topic: TopicKey | null) {
         class="rounded-full px-3 py-1.5 text-xs font-semibold transition-colors"
         :class="
           modelValue === null
-            ? 'bg-teal text-white dark:bg-mint dark:text-[#0e0e0e]'
+            ? 'bg-teal text-white dark:bg-mint dark:text-[#0E1320]'
             : 'bg-gray-200/80 text-gray-700 hover:bg-teal/15 hover:text-teal dark:bg-white/10 dark:text-cream/70 dark:hover:bg-mint/10 dark:hover:text-mint'
         "
         @click="select(null)"

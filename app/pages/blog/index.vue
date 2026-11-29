@@ -9,7 +9,7 @@ useHead(() => ({
 </script>
 
 <template>
-  <div class="min-h-screen bg-[#f5f3eb] dark:bg-[#0e0e0e]">
+  <div class="min-h-screen bg-[#F3EDE0] dark:bg-[#0E1320]">
     <header class="px-6 py-24 text-center">
       <h1 class="text-4xl font-extrabold text-gray-900 dark:text-cream sm:text-5xl">
         {{ t("blog.title") }}
@@ -24,7 +24,7 @@ useHead(() => ({
 
       <p
         v-if="pending"
-        class="rounded-2xl border border-gray-200 bg-white/80 px-6 py-12 text-center text-sm text-gray-600 dark:border-white/10 dark:bg-[#161616]/80 dark:text-cream/50"
+        class="rounded-2xl border border-gray-200 bg-white/80 px-6 py-12 text-center text-sm text-gray-600 dark:border-white/10 dark:bg-[#161E31]/80 dark:text-cream/50"
       >
         {{ t("blog.loadingPosts") }}
       </p>
@@ -41,13 +41,11 @@ useHead(() => ({
           :tags="post.tags"
         />
       </div>
-      <p v-else class="rounded-2xl border border-gray-200 bg-white/80 px-6 py-12 text-center text-sm text-gray-600 dark:border-white/10 dark:bg-[#161616]/80 dark:text-cream/50">
+      <p v-else class="rounded-2xl border border-gray-200 bg-white/80 px-6 py-12 text-center text-sm text-gray-600 dark:border-white/10 dark:bg-[#161E31]/80 dark:text-cream/50">
         {{ selectedTopic ? t("blog.noPostsForTopic") : t("blog.emptyPosts") }}
       </p>
     </main>
 
-    <footer class="border-t border-gray-200 py-12 text-center text-xs text-gray-500 dark:border-white/5 dark:text-cream/30">
-      {{ t("meta.footer") }}
-    </footer>
+    <SiteFooter />
   </div>
 </template>

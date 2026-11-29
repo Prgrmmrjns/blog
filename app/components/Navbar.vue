@@ -3,7 +3,7 @@ const route = useRoute();
 const { t } = useLocale();
 
 const links = computed(() => [
-  { to: "/freelancing", label: t("nav.freelancing"), hard: false },
+  { to: "/paper-club", label: t("nav.paperClub"), hard: false },
   { to: "/blog", label: t("nav.blog"), hard: true },
   { to: "/about", label: t("nav.about"), hard: false },
   { to: "/contact", label: t("nav.contact"), hard: false },
@@ -20,7 +20,7 @@ function isActive(path: string) {
 </script>
 
 <template>
-  <nav class="fixed left-0 right-0 top-0 z-50 border-b border-gray-200 bg-[#f5f3eb]/90 backdrop-blur-md transition-colors dark:border-white/5 dark:bg-[#0e0e0e]/80">
+  <nav class="fixed left-0 right-0 top-0 z-50 border-b border-gray-200 bg-[#F3EDE0]/90 backdrop-blur-md transition-colors dark:border-white/5 dark:bg-[#0E1320]/80">
     <div class="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:px-6">
       <NuxtLink
         to="/"

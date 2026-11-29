@@ -10,7 +10,7 @@ const themes = computed(() => [
 
 <template>
   <div
-    class="flex items-center gap-0.5 rounded-lg border border-gray-200 bg-white/80 p-0.5 dark:border-white/10 dark:bg-[#161616]/80"
+    class="flex items-center gap-0.5 rounded-lg border border-gray-200 bg-white/80 p-0.5 dark:border-white/10 dark:bg-[#161E31]/80"
     role="group"
     :aria-label="t('meta.selectTheme')"
   >

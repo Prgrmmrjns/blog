@@ -108,7 +108,7 @@ const isResult = computed(() => currentId.value === "__result__");
 
 <template>
   <section
-    class="not-prose my-12 overflow-hidden rounded-3xl border border-teal/20 bg-gradient-to-br from-teal/5 via-white to-gold/5 p-6 shadow-lg dark:border-mint/20 dark:from-[#141414] dark:via-[#141414] dark:to-gold/5 sm:p-8"
+    class="not-prose my-12 overflow-hidden rounded-3xl border border-teal/20 bg-gradient-to-br from-teal/5 via-white to-gold/5 p-6 shadow-lg dark:border-mint/20 dark:from-[#141B2C] dark:via-[#141B2C] dark:to-gold/5 sm:p-8"
     aria-labelledby="model-picker-title"
   >
     <p class="text-xs font-bold uppercase tracking-widest text-teal dark:text-mint">Decision tree</p>
@@ -119,7 +119,7 @@ const isResult = computed(() => currentId.value === "__result__");
       Answer the questions below based on your dataset and deployment requirements. The result is a starting recommendation, not a substitute for cross-validation.
     </p>
 
-    <div v-if="!isResult" class="mt-8 rounded-2xl border border-gray-200 bg-white/90 p-6 dark:border-white/10 dark:bg-[#1a1a1a]/90">
+    <div v-if="!isResult" class="mt-8 rounded-2xl border border-gray-200 bg-white/90 p-6 dark:border-white/10 dark:bg-[#1A2234]/90">
       <p class="text-base font-semibold leading-snug text-gray-900 dark:text-cream">
         {{ currentNode?.question }}
       </p>

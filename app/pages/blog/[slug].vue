@@ -26,12 +26,12 @@ useHead(() => ({
 </script>
 
 <template>
-  <div v-if="post" class="min-h-screen bg-[#f5f3eb] dark:bg-[#0e0e0e]">
-    <div class="relative flex h-[40vh] min-h-[280px] w-full items-center justify-center overflow-hidden bg-[#f5f3eb] dark:bg-[#121212]">
+  <div v-if="post" class="min-h-screen bg-[#F3EDE0] dark:bg-[#0E1320]">
+    <div class="relative flex h-[40vh] min-h-[280px] w-full items-center justify-center overflow-hidden bg-[#F3EDE0] dark:bg-[#121A2B]">
       <BlogPostHero :slug="slug" />
     </div>
 
-    <div class="border-b border-gray-200 bg-[#f5f3eb] px-8 py-10 dark:border-white/5 dark:bg-[#0e0e0e] sm:px-12">
+    <div class="border-b border-gray-200 bg-[#F3EDE0] px-8 py-10 dark:border-white/5 dark:bg-[#0E1320] sm:px-12">
       <div class="mx-auto max-w-4xl">
         <NuxtLink
           to="/"
@@ -64,8 +64,6 @@ useHead(() => ({
       <BlogComments :post-slug="slug" />
     </article>
 
-    <footer class="border-t border-gray-200 py-12 text-center text-xs text-gray-500 dark:border-white/5 dark:text-cream/30">
-      {{ t("meta.footer") }}
-    </footer>
+    <SiteFooter />
   </div>
 </template>

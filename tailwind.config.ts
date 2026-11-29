@@ -13,24 +13,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        mint: {
-          DEFAULT: "#7ADAA5",
-          dark: "#5BC48A",
-        },
-        teal: {
-          DEFAULT: "#239BA7",
-          dark: "#1A7A84",
-        },
-        cream: {
-          DEFAULT: "#ECECBB",
-        },
-        gold: {
-          DEFAULT: "#E1AA36",
-          dark: "#C99320",
-        },
+        // The Biomedical AI Paper Club palette (see paper_club/CHANNEL.md):
+        // blue = how it works, highlighter = the claim, red pen = the catch, green = verified.
+        teal: { DEFAULT: "#2F6FDB", dark: "#2459B5" },     // accent on the paper (light) theme
+        mint: { DEFAULT: "#FFE45C", dark: "#F2D33A" },     // accent on the navy (dark) theme
+        cream: { DEFAULT: "#E6EAF2" },                     // text on navy
+        gold: { DEFAULT: "rgb(var(--c-gold) / <alpha-value>)", dark: "rgb(var(--c-gold-strong) / <alpha-value>)" },
+        hi: "#FFE45C",
+        pen: "#D1342F",
+        check: "#2E9E5B",
+        navy: { DEFAULT: "#0E1320", panel: "#161E31", line: "#263049" },
+        paper: { DEFAULT: "#F3EDE0", sheet: "#FFFDF7", edge: "#DED5C2" },
       },
       fontFamily: {
-        display: ['"Playfair Display"', "Georgia", "serif"],
+        display: ['"Archivo"', "system-ui", "sans-serif"],
+        poster: ['"Anton"', "Impact", "sans-serif"],
+        hand: ['"Caveat"', "cursive"],
         body: ["Inter", "system-ui", "sans-serif"],
       },
       typography: ({ theme }) => ({
