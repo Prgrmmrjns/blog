@@ -20,7 +20,7 @@ export const episodes: Episode[] = [
   {
     slug: "threads",
     title: "Can AI Learn Cancer Without Human Labels?",
-    youtubeId: "_vkCGT_w1oA",
+    youtubeId: "We5UsttvvXo",
     date: "2026-11-29",
     duration: "7:22",
     thumbnail: "/paper-club/threads.webp",
