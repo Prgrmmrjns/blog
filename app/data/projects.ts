@@ -1,4 +1,4 @@
-export type ProjectCategory = "apps" | "ai-tools" | "quant" | "research";
+export type ProjectCategory = "apps" | "ai-tools" | "research";
 
 export interface ProjectDeepDive {
   metrics: { label: string; value: string }[];
@@ -57,44 +57,6 @@ export const projects: ProjectItem[] = [
           "PyMuPDF + SQLite-FTS5-Raumindex für sofortige wörtliche Zitat-Suche und automatisches Figure-Cropping.",
           "Spoilerfreies sokratisches Sparring (Sprache oder Text), das Gleichungen und Ablationen kritisch hinterfragt.",
           "Deterministische PRISMA-2020-Prüfung, SHA-256-Siegelung und sauberer Obsidian-Wissensgraph-Sync.",
-        ],
-      },
-    },
-  },
-  {
-    id: "orca",
-    name: "Orca",
-    category: "quant",
-    accent: "pink",
-    badge: { en: "Quant Lab · Paper Only", de: "Quant-Labor · Nur Paper" },
-    tagline: {
-      en: "Deterministic multi-book regime & event-driven quantitative paper-trading engine.",
-      de: "Deterministische Multi-Book-Regime- & Event-Engine für quantitatives Paper-Trading.",
-    },
-    description: {
-      en: "Strict out-of-sample walk-forward research lab (2023–24 train → 2025–26 OOS) testing adaptive volatility-regime scaling, hedged event funnels, and all-weather multi-asset allocations on public market data—at €0 LLM/API cost with live order placement hard-disabled.",
-      de: "Strenges Out-of-Sample-Walk-Forward-Labor (2023–24 Train → 2025–26 OOS) für adaptive Volatilitätsregime, gehedgte Event-Funnels und All-Weather-Allokationen auf öffentlichen Marktdaten—bei 0 € API-Kosten und hart deaktivierter Live-Orderausführung.",
-    },
-    stack: ["Python", "FastAPI", "Walk-Forward OOS", "Regime Switching", "GitHub Actions", "Vercel"],
-    liveUrl: "https://orca-paper.vercel.app",
-    githubUrl: "https://github.com/Prgrmmrjns/Orca",
-    relatedPosts: [],
-    deepDive: {
-      metrics: [
-        { label: "OOS CAGR", value: "+17.4%" },
-        { label: "OOS Sharpe", value: "+1.29" },
-        { label: "Max Drawdown", value: "-7.4%" },
-      ],
-      architecture: {
-        en: [
-          "Adaptive Learning Agent: detects volatility shocks (e.g. HIGH_VOL_SHOCK) and dynamically rotates risk exposure into defensive sleeves (SHY) — -7.4% MaxDD vs SPY -18.8% and BTC -53.1%.",
-          "Orca Events Funnel: deterministic news/macro catalyst filter dropping >93% noise (N=213 hedged backtest trades, +21.5% cumulative / -13.4% DD).",
-          "All-Weather Combo: 5 parallel €1,000 paper books (+1.51 holdout Sharpe, -8.6% MaxDD) ticked daily via automated GitHub Actions with mode: paper hard-enforced.",
-        ],
-        de: [
-          "Adaptive Learning Agent: erkennt Volatilitätsschocks (z. B. HIGH_VOL_SHOCK) und schichtet Risiko dynamisch defensiv um — -7,4 % MaxDD vs. SPY -18,8 % und BTC -53,1 %.",
-          "Orca Events Funnel: deterministischer Makro-/Event-Filter, der >93 % Rauschen entfernt (N=213 gehedgte Trades, +21,5 % kumulativ / -13,4 % DD).",
-          "All-Weather Combo: 5 parallele 1.000-€-Paper-Books (+1,51 Holdout-Sharpe, -8,6 % MaxDD), täglich automatisiert über GitHub Actions mit striktem Paper-Modus.",
         ],
       },
     },

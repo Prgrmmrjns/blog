@@ -4,7 +4,6 @@ import { projects, type ProjectCategory } from "~/data/projects";
 const { t, locale } = useLocale();
 const activeCategory = ref<"all" | ProjectCategory>("all");
 const expandedDeepDive = ref<Record<string, boolean>>({
-  orca: true,
   "socratic-studio": true,
 });
 
@@ -12,7 +11,6 @@ const filters = computed(() => [
   { key: "all" as const, label: t("projects.allFilter") },
   { key: "apps" as const, label: t("projects.appsFilter") },
   { key: "ai-tools" as const, label: t("projects.aiToolsFilter") },
-  { key: "quant" as const, label: t("projects.quantFilter") },
   { key: "research" as const, label: t("projects.researchFilter") },
 ]);
 
@@ -118,7 +116,7 @@ usePageSeo({
                 </p>
               </div>
 
-              <!-- Architecture Deep Dive (Socratic Studio & Orca) -->
+              <!-- Architecture Deep Dive (Socratic Studio) -->
               <div v-if="proj.deepDive" class="mt-4 rounded-xl border border-slate-200 bg-slate-50/80 p-4 dark:border-lab-line dark:bg-lab-bg/75">
                 <div class="flex items-center justify-between gap-2">
                   <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-teal dark:text-neon-cyan">

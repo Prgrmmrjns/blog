@@ -34,8 +34,8 @@ const labNodes: LabNodeMeta[] = [
     route: "/projects",
     title: { en: "Apps & Open-Source Tools", de: "Apps & Open-Source-Tools" },
     subtitle: {
-      en: "Socratic Studio, MEALA Android app, Spielfeld Bundesliga ML, Space Chess & Orca.",
-      de: "Socratic Studio, MEALA Android-App, Spielfeld Bundesliga-ML, Space Chess & Orca.",
+      en: "Socratic Studio, MEALA Android app, Spielfeld Bundesliga ML & Space Chess.",
+      de: "Socratic Studio, MEALA Android-App, Spielfeld Bundesliga-ML & Space Chess.",
     },
     metric: "7+ Shipped Builds",
   },
