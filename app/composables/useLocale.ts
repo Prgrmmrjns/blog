@@ -19,8 +19,7 @@ function resolvePath(obj: Record<string, unknown>, path: string): string | undef
 }
 
 export function useLocale() {
-  const localeCookie = useCookie<Locale>("locale", {
-    default: () => "en",
+  const localeCookie = useCookie<Locale | undefined>("locale", {
     maxAge: 60 * 60 * 24 * 365,
   });
 
@@ -55,9 +54,6 @@ export function useLocale() {
   watch(
     locale,
     (next) => {
-      if (localeCookie.value !== next) {
-        localeCookie.value = next;
-      }
       if (import.meta.client) {
         document.documentElement.lang = next;
       }

@@ -7,6 +7,17 @@ usePageSeo({
   description: () => t("meta.siteDescription"),
   image: "/blender/hero-hybrid-ai.webp",
 });
+
+useHead({
+  link: [
+    {
+      rel: "preload",
+      as: "image",
+      href: "/blender/hero-hybrid-ai.webp",
+      fetchpriority: "high",
+    },
+  ],
+});
 </script>
 
 <template>
@@ -16,6 +27,7 @@ usePageSeo({
       v-if="reducedMotion"
       src="/blender/hero-hybrid-ai.webp"
       alt="Mount Fuji at golden dawn reflected in a calm lake with cherry blossoms"
+      fetchpriority="high"
       class="absolute inset-0 h-full w-full object-cover object-center"
     />
     <video
@@ -27,7 +39,7 @@ usePageSeo({
       loop
       muted
       playsinline
-      preload="auto"
+      preload="metadata"
       class="absolute inset-0 h-full w-full object-cover object-center"
     />
 

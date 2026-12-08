@@ -3,7 +3,27 @@ export default defineNuxtConfig({
   future: {
     compatibilityVersion: 4,
   },
-  modules: ["@nuxtjs/tailwindcss", "@nuxtjs/google-fonts", "@nuxt/content", "@nuxtjs/supabase"],
+  modules: [
+    "@nuxtjs/tailwindcss",
+    "@nuxtjs/google-fonts",
+    "@nuxt/content",
+    "@nuxtjs/supabase",
+    "@vercel/analytics/nuxt",
+  ],
+  routeRules: {
+    "/": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/about": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/research": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/projects": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/paper-club": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/blog": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/blog/**": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/contact": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/blender/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
+    "/icons/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
+    "/projects/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
+    "/paper-club/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
+  },
   content: {
     experimental: { sqliteConnector: "native" },
   },

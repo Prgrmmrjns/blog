@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { SpeedInsights } from "@vercel/speed-insights/nuxt";
 import { buildSiteGraphJsonLd } from "~/data/person";
 
 const { locale } = useLocale();
@@ -39,5 +40,6 @@ useHead(() => ({
     <main class="pt-16">
       <NuxtPage />
     </main>
+    <SpeedInsights />
   </div>
 </template>
