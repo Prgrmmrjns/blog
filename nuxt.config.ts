@@ -21,8 +21,6 @@ export default defineNuxtConfig({
     "/contact": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/blender/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
     "/icons/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
-    "/projects/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
-    "/paper-club/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },
   },
   content: {
     experimental: { sqliteConnector: "native" },
