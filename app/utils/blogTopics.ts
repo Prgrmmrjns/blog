@@ -1,5 +1,10 @@
 export const TOPIC_LABELS = {
   "machine-learning": "Machine Learning",
+  "causal-ml": "Causal ML",
+  "world-models": "World Models",
+  automation: "AI Automation",
+  europe: "Europe & Policy",
+  "knowledge-graphs": "Knowledge Graphs",
   diabetes: "Diabetes",
   health: "Health",
   research: "Research",
@@ -15,6 +20,11 @@ export type TopicKey = keyof typeof TOPIC_LABELS;
 
 const TAG_TO_TOPIC: Record<string, TopicKey> = {
   "Machine Learning": "machine-learning",
+  "Causal ML": "causal-ml",
+  "World Models": "world-models",
+  "AI Automation": "automation",
+  "Europe & Policy": "europe",
+  "Knowledge Graphs": "knowledge-graphs",
   Diabetes: "diabetes",
   Health: "health",
   Research: "research",

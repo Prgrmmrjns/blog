@@ -24,22 +24,23 @@ export default defineNuxtConfig({
       Anton: [400],
       Caveat: [600, 700],
       Inter: [300, 400, 500, 600, 700],
+      "JetBrains Mono": [400, 500, 600],
     },
     display: "swap",
   },
   app: {
     head: {
-      title: "Jonas Wolber — Biomedical AI, the Paper Club & the blog",
+      title: "Jonas Wolber — Biomedical AI, Research, Apps & the Paper Club",
       meta: [
         {
           name: "description",
           content:
-            "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: The Biomedical AI Paper Club on YouTube and Spotify, and a blog on science, AI, medicine and health.",
+            "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: hybrid biomedical ML, open-source tools, apps, and The Biomedical AI Paper Club.",
         },
-        { property: "og:image", content: "/paper-club/banner.webp" },
-        { name: "theme-color", content: "#0E1320" },
+        { property: "og:image", content: "/blender/hero-hybrid-ai.webp" },
+        { name: "theme-color", content: "#0A0F1E" },
       ],
-      link: [{ rel: "icon", type: "image/webp", href: "/paper-club/logo.webp" }],
+      link: [{ rel: "icon", type: "image/png", href: "/favicon-profile.png" }],
     },
   },
 });

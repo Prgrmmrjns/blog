@@ -4,37 +4,94 @@
 
 @layer base {
   :root {
-    --c-gold: 209 52 47;        /* red pen on paper */
-    --c-gold-strong: 170 38 34;
+    --c-gold: 217 45 96;        /* pink/magenta accent on light paper */
+    --c-gold-strong: 185 28 76;
   }
   html.dark {
-    --c-gold: 239 90 80;        /* red pen on navy */
-    --c-gold-strong: 209 52 47;
+    --c-gold: 255 61 127;       /* neon pink on deep navy */
+    --c-gold-strong: 225 41 103;
   }
   body {
-    @apply bg-[#F3EDE0] text-gray-900 font-body transition-colors duration-200;
+    @apply bg-[#F6F3EC] text-slate-900 font-body transition-colors duration-200 antialiased;
   }
   html.dark body {
-    @apply bg-[#0E1320] text-cream;
+    @apply bg-[#0A0F1E] text-cream;
   }
   h1, h2, h3, h4 {
     @apply font-display;
   }
 }
 
-/* the notebook grid of the channel's desk, used behind hero sections */
-.desk-grid {
+/* Neon Lab coordinate grid */
+.desk-grid,
+.lab-grid {
   background-image:
-    linear-gradient(to right, rgb(0 0 0 / 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(0 0 0 / 0.05) 1px, transparent 1px);
-  background-size: 32px 32px;
+    linear-gradient(to right, rgb(15 23 42 / 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(15 23 42 / 0.055) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
-html.dark .desk-grid {
+
+html.dark .desk-grid,
+html.dark .lab-grid {
   background-image:
-    linear-gradient(to right, rgb(38 48 73 / 0.7) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(38 48 73 / 0.7) 1px, transparent 1px);
+    linear-gradient(to right, rgb(35 48 79 / 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(35 48 79 / 0.55) 1px, transparent 1px);
 }
+
 .highlight {
-  background: linear-gradient(transparent 70%, #ffe45c 70%, #ffe45c 92%, transparent 92%);
+  background: linear-gradient(transparent 66%, rgba(255, 228, 92, 0.85) 66%, rgba(255, 228, 92, 0.85) 94%, transparent 94%);
   padding: 0 0.08em;
+}
+
+html.dark .highlight {
+  background: linear-gradient(transparent 68%, rgba(255, 228, 92, 0.32) 68%, rgba(255, 228, 92, 0.32) 94%, transparent 94%);
+  color: #FFE45C;
+}
+
+.neon-card {
+  @apply rounded-2xl border border-slate-200/90 bg-white/90 shadow-sm backdrop-blur-md transition-all duration-300 dark:border-lab-line dark:bg-lab-surface/85 dark:shadow-none;
+}
+
+.neon-card-hover {
+  @apply hover:-translate-y-0.5 hover:border-teal/40 hover:shadow-lg dark:hover:border-neon-cyan/45 dark:hover:shadow-[0_18px_50px_-14px_rgba(34,211,238,0.22)];
+}
+
+.neon-glow-cyan {
+  box-shadow: 0 0 36px -8px rgba(34, 211, 238, 0.35);
+}
+
+.neon-glow-yellow {
+  box-shadow: 0 0 36px -8px rgba(255, 228, 92, 0.3);
+}
+
+.neon-glow-pink {
+  box-shadow: 0 0 36px -8px rgba(255, 61, 127, 0.3);
+}
+
+.neon-glow-lime {
+  box-shadow: 0 0 36px -8px rgba(57, 255, 136, 0.3);
+}
+
+.draft-callout {
+  @apply rounded-2xl border border-amber-500/35 bg-amber-50/80 p-4 text-sm text-amber-950 dark:border-neon-yellow/35 dark:bg-neon-yellow/10 dark:text-neon-yellow;
+}
+
+@keyframes calmKenBurns {
+  0%, 100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.045) translate3d(-0.6%, -0.6%, 0);
+  }
+}
+
+.calm-ken-burns {
+  animation: calmKenBurns 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .calm-ken-burns {
+    animation: none;
+  }
 }

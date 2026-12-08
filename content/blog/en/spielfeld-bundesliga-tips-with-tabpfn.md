@@ -4,6 +4,8 @@ excerpt: TabPFN produces the probabilities. An 11v11 board lets me test what lin
 date: "2026-07-23"
 locale: en
 slug: spielfeld-bundesliga-tips-with-tabpfn
+relatedProjects:
+  - spielfeld
 topics:
   - machine-learning
   - ai
@@ -70,9 +72,11 @@ Spielfeld gives it the historical fixtures and their labels — home, draw, or a
 
 `predict.py` generates predictions and explanation plots ahead of time. The FastAPI app on Vercel does not need to load a large model for every page view. It serves a small JSON payload and refreshes the lineups through a daily job.
 
-![From Bundesliga data through features and TabPFN to the interactive Spielfeld lab](/spielfeld-model-pipeline.svg)
-
 ## The lineup lab
+
+The interesting part is not the tip itself. It is what happens when you poke it.
+
+![Poke the tip: inspect the pitch, swap a starter, watch the probability and drivers move](/spielfeld-model-pipeline.svg)
 
 The match detail places the prediction beside the pitch. I can replace a starter with two taps or use **Best XI** to select the strongest available squad. The probability bars update immediately, and a short log shows which players moved and by how much the XI strength changed.
 

@@ -4,6 +4,8 @@ excerpt: TabPFN berechnet die Wahrscheinlichkeiten. Auf dem 11-gegen-11-Board ka
 date: "2026-07-23"
 locale: de
 slug: spielfeld-bundesliga-tips-with-tabpfn
+relatedProjects:
+  - spielfeld
 topics:
   - machine-learning
   - ai
@@ -70,9 +72,11 @@ Spielfeld übergibt die historischen Spiele samt Zielklasse — Heim, Remis oder
 
 `predict.py` erzeugt die Vorhersagen und Erklärungen im Voraus. Die FastAPI-App muss auf Vercel deshalb kein großes Modell pro Seitenaufruf laden. Sie liefert eine kleine JSON-Datei aus und aktualisiert die Aufstellungen über einen täglichen Job.
 
-![Vom Bundesliga-Spiel über Features und TabPFN bis zum interaktiven Spielfeld-Lab](/spielfeld-model-pipeline.svg)
-
 ## Das Aufstellungs-Lab
+
+Interessant ist nicht der Tipp selbst. Interessant ist, was passiert, wenn man ihn anstupst.
+
+![Tipp anstupsen: Spielfeld prüfen, Starter tauschen, Wahrscheinlichkeit und Treiber bewegen sich](/spielfeld-model-pipeline.svg)
 
 Im Match-Detail liegt die Vorhersage direkt neben dem Spielfeld. Ich kann einen Starter mit zwei Taps austauschen oder per **Best XI** die stärkste verfügbare Mannschaft setzen. Die Wahrscheinlichkeitsbalken aktualisieren sich sofort, und ein kurzes Log zeigt, welche Spieler gewechselt haben und wie stark sich die XI-Stärke verändert hat.
 

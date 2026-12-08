@@ -39,6 +39,7 @@ useHead(() => ({
           :date="post.date"
           :topics="post.topics"
           :tags="post.tags"
+          :status="post.status"
         />
       </div>
       <p v-else class="rounded-2xl border border-gray-200 bg-white/80 px-6 py-12 text-center text-sm text-gray-600 dark:border-white/10 dark:bg-[#161E31]/80 dark:text-cream/50">

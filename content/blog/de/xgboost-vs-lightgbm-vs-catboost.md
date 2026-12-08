@@ -4,6 +4,9 @@ excerpt: Wie Gradient Boosting funktioniert, was XGBoost, LightGBM und CatBoost 
 date: "2026-06-17"
 locale: de
 slug: xgboost-vs-lightgbm-vs-catboost
+relatedProjects:
+  - cleverhans-bench
+  - spielfeld
 topics:
   - machine-learning
   - ai

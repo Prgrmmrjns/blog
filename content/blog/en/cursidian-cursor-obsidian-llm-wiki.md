@@ -4,6 +4,9 @@ excerpt: I open-sourced the vault pattern I use for scientific work — immutabl
 date: "2026-07-22"
 locale: en
 slug: cursidian-cursor-obsidian-llm-wiki
+relatedProjects:
+  - obsidian-research-agent
+  - llm-lit-review
 topics:
   - llms
   - research

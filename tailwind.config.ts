@@ -13,32 +13,50 @@ export default {
   theme: {
     extend: {
       colors: {
-        // The Biomedical AI Paper Club palette (see paper_club/CHANNEL.md):
-        // blue = how it works, highlighter = the claim, red pen = the catch, green = verified.
-        teal: { DEFAULT: "#2F6FDB", dark: "#2459B5" },     // accent on the paper (light) theme
-        mint: { DEFAULT: "#FFE45C", dark: "#F2D33A" },     // accent on the navy (dark) theme
-        cream: { DEFAULT: "#E6EAF2" },                     // text on navy
-        gold: { DEFAULT: "rgb(var(--c-gold) / <alpha-value>)", dark: "rgb(var(--c-gold-strong) / <alpha-value>)" },
+        // Neon Lab palette (shared with The Biomedical AI Paper Club)
+        lab: {
+          bg: "#0A0F1E",
+          surface: "#11182C",
+          elevated: "#17213A",
+          line: "#23304F",
+        },
+        neon: {
+          cyan: "#22D3EE",
+          yellow: "#FFE45C",
+          pink: "#FF3D7F",
+          lime: "#39FF88",
+          violet: "#8B5CF6",
+        },
+        // Semantic aliases preserved for existing blog hero components
+        teal: { DEFAULT: "#0284C7", dark: "#0369A1" },
+        mint: { DEFAULT: "#22D3EE", dark: "#06B6D4" },
+        cream: { DEFAULT: "#E6EAF2" },
+        gold: {
+          DEFAULT: "rgb(var(--c-gold) / <alpha-value>)",
+          dark: "rgb(var(--c-gold-strong) / <alpha-value>)",
+        },
         hi: "#FFE45C",
-        pen: "#D1342F",
-        check: "#2E9E5B",
-        navy: { DEFAULT: "#0E1320", panel: "#161E31", line: "#263049" },
-        paper: { DEFAULT: "#F3EDE0", sheet: "#FFFDF7", edge: "#DED5C2" },
+        pen: "#FF3D7F",
+        check: "#39FF88",
+        navy: { DEFAULT: "#0A0F1E", panel: "#11182C", line: "#23304F" },
+        paper: { DEFAULT: "#F6F3EC", sheet: "#FFFFFF", edge: "#E2DDD2" },
       },
       fontFamily: {
         display: ['"Archivo"', "system-ui", "sans-serif"],
         poster: ['"Anton"', "Impact", "sans-serif"],
         hand: ['"Caveat"', "cursive"],
         body: ["Inter", "system-ui", "sans-serif"],
+        mono: ['"JetBrains Mono"', "ui-monospace", "SFMono-Regular", "monospace"],
       },
       typography: ({ theme }) => ({
         cream: {
           css: {
             "--tw-prose-body": theme("colors.cream"),
             "--tw-prose-headings": theme("colors.cream"),
-            "--tw-prose-links": theme("colors.mint"),
+            "--tw-prose-links": theme("colors.neon.cyan"),
             "--tw-prose-bold": theme("colors.cream"),
-            "--tw-prose-quotes": theme("colors.gold"),
+            "--tw-prose-quotes": theme("colors.neon.yellow"),
+            "--tw-prose-code": theme("colors.neon.cyan"),
             "--tw-prose-invert-body": theme("colors.cream"),
             "--tw-prose-invert-headings": theme("colors.cream"),
           },

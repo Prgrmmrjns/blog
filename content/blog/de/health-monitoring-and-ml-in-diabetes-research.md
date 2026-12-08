@@ -4,6 +4,10 @@ excerpt: "In meiner neuesten Arbeit kombinieren wir Sprachmodelle, mechanistisch
 date: "2026-06-15"
 locale: de
 slug: health-monitoring-and-ml-in-diabetes-research
+relatedProjects:
+  - glucovision
+  - docas
+  - meal-jepa
 topics:
   - machine-learning
   - diabetes

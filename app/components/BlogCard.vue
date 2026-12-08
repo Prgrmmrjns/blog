@@ -9,7 +9,10 @@ const props = defineProps<{
   tags?: string[];
   slug: string;
   to: string;
+  status?: "published" | "draft";
 }>();
+
+const { t } = useLocale();
 
 const topicLabels = computed(() =>
   getPostTopics(props).slice(0, 2).map((key) => topicLabel(key)),
@@ -24,11 +27,17 @@ function navigateHard(path: string) {
 <template>
   <a
     :href="to"
-    class="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-500 hover:scale-[1.01] hover:shadow-xl dark:bg-[#161E31] dark:shadow-none dark:hover:shadow-[0_20px_60px_-10px_rgba(255,228,92,0.15)]"
+    class="group neon-card neon-card-hover flex flex-col overflow-hidden"
     @click.prevent="navigateHard(to)"
   >
-    <div class="relative aspect-[16/9] shrink-0 overflow-hidden bg-[#F3EDE0] dark:bg-[#121A2B]">
+    <div class="relative aspect-[16/9] shrink-0 overflow-hidden bg-lab-bg">
       <BlogPostHero :slug="slug" compact />
+      <span
+        v-if="status === 'draft'"
+        class="absolute left-3 top-3 rounded-full border border-neon-yellow/50 bg-lab-bg/85 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-neon-yellow backdrop-blur"
+      >
+        {{ t("blog.draftBadge") }}
+      </span>
     </div>
 
     <div class="flex flex-1 flex-col p-6">
@@ -36,18 +45,18 @@ function navigateHard(path: string) {
         <span
           v-for="label in topicLabels"
           :key="label"
-          class="rounded-full bg-gold/20 px-2 py-0.5 text-xs font-semibold text-gold"
+          class="rounded-full bg-gold/15 px-2.5 py-0.5 text-xs font-semibold text-gold"
         >
           {{ label }}
         </span>
       </div>
-      <h3 class="text-xl font-bold text-gray-900 transition-colors duration-300 group-hover:text-teal dark:text-cream dark:group-hover:text-mint sm:text-2xl">
+      <h3 class="text-xl font-bold text-slate-900 transition-colors duration-300 group-hover:text-teal dark:text-cream dark:group-hover:text-neon-cyan sm:text-2xl">
         {{ title }}
       </h3>
-      <p class="mt-2 flex-1 text-sm font-light leading-relaxed text-gray-600 line-clamp-2 dark:text-cream/50">
+      <p class="mt-2 flex-1 text-sm font-light leading-relaxed text-slate-600 line-clamp-2 dark:text-cream/60">
         {{ excerpt }}
       </p>
-      <p class="mt-4 text-xs text-gray-500 dark:text-cream/40">
+      <p class="mt-4 font-mono text-xs text-slate-500 dark:text-cream/45">
         {{ date }}
       </p>
     </div>

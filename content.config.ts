@@ -9,6 +9,8 @@ const postSchema = z.object({
   topics: z.array(z.string()).default([]),
   locale: z.enum(["en", "de"]),
   slug: z.string(),
+  status: z.enum(["published", "draft"]).default("published"),
+  relatedProjects: z.array(z.string()).default([]),
 });
 
 export default defineContentConfig({

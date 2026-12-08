@@ -2,7 +2,7 @@
 useHead({
   script: [
     {
-      innerHTML: `(function(){var t=localStorage.getItem('theme');var d=!(t==='light'||(t!=='dark'&&!window.matchMedia('(prefers-color-scheme: dark)').matches));document.documentElement.classList.toggle('dark',d);})();`,
+      innerHTML: `(function(){var t=localStorage.getItem('theme');var d=t!=='light';document.documentElement.classList.toggle('dark',d);})();`,
       tagPosition: "head",
     },
   ],
@@ -10,7 +10,7 @@ useHead({
 </script>
 
 <template>
-  <div>
+  <div class="min-h-screen bg-paper text-slate-900 dark:bg-lab-bg dark:text-cream">
     <Navbar />
     <main class="pt-16">
       <NuxtPage />

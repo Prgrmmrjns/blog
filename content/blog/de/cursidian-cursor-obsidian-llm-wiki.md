@@ -4,6 +4,9 @@ excerpt: Ich habe das Vault-Muster, mit dem ich wissenschaftlich arbeite, open-s
 date: "2026-07-22"
 locale: de
 slug: cursidian-cursor-obsidian-llm-wiki
+relatedProjects:
+  - obsidian-research-agent
+  - llm-lit-review
 topics:
   - llms
   - research
