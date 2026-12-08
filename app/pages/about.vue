@@ -1,10 +1,18 @@
 <script setup lang="ts">
 const { t, tm } = useLocale();
 
-useHead(() => ({
-  title: t("about.title"),
-  meta: [{ name: "description", content: t("about.metaDescription") }],
-}));
+const { siteUrl } = usePageSeo({
+  title: () => t("about.title"),
+  description: () => t("about.metaDescription"),
+  image: "/profile.jpg",
+  type: "profile",
+  jsonLd: () => ({
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: `${siteUrl.value}/about`,
+    mainEntity: { "@id": `${siteUrl.value}/#person` },
+  }),
+});
 
 const focusAreas = computed(() => tm<string[]>("about.focusAreas"));
 const hobbies = computed(() => tm<string[]>("about.hobbies"));

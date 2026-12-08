@@ -33,7 +33,7 @@ const externalLinks = [
           :key="link.href"
           :href="link.href"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="me noopener noreferrer"
           class="text-xs font-semibold text-slate-700 transition-colors hover:text-teal dark:text-cream/70 dark:hover:text-neon-yellow"
         >
           {{ link.label }} ↗

@@ -18,10 +18,37 @@ async function copyBibtex(id: string, bibtex: string) {
   }
 }
 
-useHead(() => ({
-  title: t("research.title"),
-  meta: [{ name: "description", content: t("research.metaDescription") }],
-}));
+const { siteUrl } = usePageSeo({
+  title: () => t("research.title"),
+  description: () => t("research.metaDescription"),
+  image: "/blender/pillar-research.webp",
+  jsonLd: () => ({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    url: `${siteUrl.value}/research`,
+    name: t("research.title"),
+    description: t("research.metaDescription"),
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: publications.map((pub, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "ScholarlyArticle",
+          name: pub.title,
+          datePublished: pub.year,
+          sameAs: pub.url,
+          identifier: `https://doi.org/${pub.doi}`,
+          author: { "@id": `${siteUrl.value}/#person` },
+          isPartOf: {
+            "@type": "Periodical",
+            name: pub.venue,
+          },
+        },
+      })),
+    },
+  }),
+});
 </script>
 
 <template>

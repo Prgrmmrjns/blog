@@ -2,10 +2,10 @@
 const { t } = useLocale();
 const { pending, selectedTopic, allTopics, filteredPosts } = useBlogPostList("blog-posts");
 
-useHead(() => ({
-  title: `Blog — Jonas Wolber`,
-  meta: [{ name: "description", content: t("blog.metaDescription") }],
-}));
+usePageSeo({
+  title: () => "Blog — Jonas Wolber",
+  description: () => t("blog.metaDescription"),
+});
 </script>
 
 <template>

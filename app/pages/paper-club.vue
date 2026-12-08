@@ -19,13 +19,11 @@ function dotColor(color: string) {
   }
 }
 
-useHead(() => ({
-  title: t("paperClub.title"),
-  meta: [
-    { name: "description", content: t("paperClub.metaDescription") },
-    { property: "og:image", content: "/paper-club/banner.webp" },
-  ],
-}));
+usePageSeo({
+  title: () => t("paperClub.title"),
+  description: () => t("paperClub.metaDescription"),
+  image: "/paper-club/banner.webp",
+});
 </script>
 
 <template>

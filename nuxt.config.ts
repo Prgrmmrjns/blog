@@ -13,6 +13,10 @@ export default defineNuxtConfig({
   runtimeConfig: {
     slackBotToken: process.env.SLACK_BOT_TOKEN || "",
     slackContactChannel: process.env.SLACK_CONTACT_CHANNEL || "D0BETM8FX0C",
+    public: {
+      siteUrl: (process.env.NUXT_PUBLIC_SITE_URL || "https://jonaswolber.dev").replace(/\/+$/, ""),
+      googleSiteVerification: process.env.NUXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
+    },
   },
   tailwindcss: {
     cssPath: "~/assets/css/tailwind.css",
@@ -37,7 +41,6 @@ export default defineNuxtConfig({
           content:
             "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: hybrid biomedical ML, open-source tools, apps, and The Biomedical AI Paper Club.",
         },
-        { property: "og:image", content: "/blender/hero-hybrid-ai.webp" },
         { name: "theme-color", content: "#0A0F1E" },
       ],
       link: [{ rel: "icon", type: "image/png", href: "/favicon-profile.png" }],

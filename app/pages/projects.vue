@@ -35,10 +35,11 @@ function badgeClass(accent: "cyan" | "yellow" | "pink" | "lime") {
   }
 }
 
-useHead(() => ({
-  title: t("projects.title"),
-  meta: [{ name: "description", content: t("projects.metaDescription") }],
-}));
+usePageSeo({
+  title: () => t("projects.title"),
+  description: () => t("projects.metaDescription"),
+  image: "/blender/hero-hybrid-ai.webp",
+});
 </script>
 
 <template>

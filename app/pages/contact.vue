@@ -57,10 +57,10 @@ async function submit() {
   }
 }
 
-useHead(() => ({
-  title: t("contact.title"),
-  meta: [{ name: "description", content: t("contact.metaDescription") }],
-}));
+usePageSeo({
+  title: () => t("contact.title"),
+  description: () => t("contact.metaDescription"),
+});
 </script>
 
 <template>
@@ -161,7 +161,7 @@ useHead(() => ({
             :key="link.href"
             :href="link.href"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="me noopener noreferrer"
             class="group neon-card neon-card-hover flex items-center gap-5 p-5"
           >
             <div class="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-white p-2 shadow-sm ring-1 ring-slate-100 transition-transform duration-300 group-hover:scale-105 dark:bg-lab-bg dark:ring-lab-line">

@@ -2,10 +2,11 @@
 const { t } = useLocale();
 const { reducedMotion } = useReducedMotion();
 
-useHead(() => ({
-  title: t("meta.siteTitle"),
-  meta: [{ name: "description", content: t("meta.siteDescription") }],
-}));
+usePageSeo({
+  title: () => t("meta.siteTitle"),
+  description: () => t("meta.siteDescription"),
+  image: "/blender/hero-hybrid-ai.webp",
+});
 </script>
 
 <template>

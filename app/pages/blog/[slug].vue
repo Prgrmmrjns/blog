@@ -19,10 +19,26 @@ if (!post.value) {
   throw createError({ statusCode: 404, statusMessage: t("blog.postNotFound") });
 }
 
-useHead(() => ({
-  title: `${post.value?.title ?? ""} — Jonas Wolber`,
-  meta: [{ name: "description", content: post.value?.excerpt ?? "" }],
-}));
+const { siteUrl, canonicalUrl } = usePageSeo({
+  title: () => `${post.value?.title ?? ""} — Jonas Wolber`,
+  description: () => post.value?.excerpt ?? "",
+  type: "article",
+  noindex: () => post.value?.status === "draft",
+  publishedTime: () => post.value?.date,
+  jsonLd: () => {
+    if (!post.value || post.value.status === "draft") return null;
+    return {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      headline: post.value.title,
+      description: post.value.excerpt,
+      datePublished: post.value.date,
+      url: canonicalUrl.value,
+      author: { "@id": `${siteUrl.value}/#person` },
+      publisher: { "@id": `${siteUrl.value}/#person` },
+    };
+  },
+});
 </script>
 
 <template>

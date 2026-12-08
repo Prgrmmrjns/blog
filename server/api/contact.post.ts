@@ -29,7 +29,7 @@ export default defineEventHandler(async (event) => {
   }
 
   const text = [
-    "Contact form on jonaswolber.vercel.app",
+    "Contact form on jonaswolber.dev",
     `Name: ${slackPlain(name)}`,
     `Email: ${slackPlain(email)}`,
     "",
