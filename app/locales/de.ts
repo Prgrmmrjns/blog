@@ -182,7 +182,7 @@ export default {
       "Kontakt zu Jonas Wolber für Forschungskooperationen, Vorträge oder einfach zum Hallo sagen.",
     label: "Kontakt",
     heading: "Lass uns reden",
-    subtitle: "Forschungskooperation, Fragen zu Papers, Vorträge — schreib hier, oder wähle unten einen Kanal.",
+    subtitle: "Forschungskooperation, Fragen zu Papers, Vorträge — wähle unten einen Kanal.",
     formLabel: "Direkt schreiben",
     topicLabel: "Thema",
     topics: {

@@ -188,7 +188,7 @@ export default {
       "Reach Jonas Wolber for research collaboration, speaking, or just to say hello.",
     label: "Contact",
     heading: "Let's talk",
-    subtitle: "Research collaboration, paper questions, speaking — write here, or pick a channel below.",
+    subtitle: "Research collaboration, paper questions, speaking — pick a channel below.",
     formLabel: "Write directly",
     topicLabel: "Topic",
     topics: {

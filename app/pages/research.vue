@@ -54,28 +54,16 @@ const { siteUrl } = usePageSeo({
 <template>
   <div class="min-h-screen bg-paper dark:bg-lab-bg">
     <header class="lab-grid relative overflow-hidden border-b border-slate-200 px-6 py-14 dark:border-lab-line">
-      <div class="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.2fr_0.9fr]">
-        <div>
-          <p class="font-mono text-xs font-semibold uppercase tracking-[0.24em] text-teal dark:text-neon-cyan">
-            {{ t("research.kicker") }}
-          </p>
-          <h1 class="mt-2 text-4xl font-extrabold text-slate-900 dark:text-cream sm:text-5xl">
-            {{ t("research.heading") }}
-          </h1>
-          <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-cream/75">
-            {{ t("research.lead") }}
-          </p>
-        </div>
-        <div class="neon-glow-cyan overflow-hidden rounded-2xl border border-slate-200 dark:border-neon-cyan/30">
-          <BlenderLoop
-            src=""
-            poster="/blender/pillar-research.webp"
-            alt="Calm golden-hour ocean and misty coastal horizon"
-            aspect-class="aspect-[16/10]"
-            rounded-class="rounded-none"
-            still-only
-          />
-        </div>
+      <div class="mx-auto max-w-7xl">
+        <p class="font-mono text-xs font-semibold uppercase tracking-[0.24em] text-teal dark:text-neon-cyan">
+          {{ t("research.kicker") }}
+        </p>
+        <h1 class="mt-2 text-4xl font-extrabold text-slate-900 dark:text-cream sm:text-5xl">
+          {{ t("research.heading") }}
+        </h1>
+        <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-cream/75">
+          {{ t("research.lead") }}
+        </p>
       </div>
     </header>
 
