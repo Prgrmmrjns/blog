@@ -66,7 +66,7 @@ export const publications: Publication[] = [
       de: "Verbindet multimodale LLM-Makronährstoffextraktion aus Essensfotos mit personalisierten mechanistischen Bézier-Absorptionskernen für Glukoseprognosen ohne mühsames manuelles Kohlenhydratzählen.",
     },
     metrics: ["D1NAMO & AZT1D cohorts", "Mechanistic Bézier kernels", "Multimodal LLMs"],
-    image: "/projects/glucovision-hero.webp",
+    image: "/research/glucovision-pipeline.webp",
     doi: "10.1016/j.jbi.2025.104945",
     url: "https://www.sciencedirect.com/science/article/pii/S1532046425001741",
     github: "https://github.com/Prgrmmrjns/Glucovision",

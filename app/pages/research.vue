@@ -116,12 +116,12 @@ const { siteUrl } = usePageSeo({
               :href="pub.url"
               target="_blank"
               rel="noopener noreferrer"
-              class="group block overflow-hidden border-b border-slate-200 bg-lab-bg dark:border-lab-line lg:border-b-0 lg:border-r"
+              class="group flex items-center justify-center overflow-hidden border-b border-slate-200 bg-white p-4 dark:border-lab-line lg:border-b-0 lg:border-r"
             >
               <img
                 :src="pub.image"
-                :alt="`${pub.title} — graphical abstract`"
-                class="aspect-[16/10] h-full w-full object-cover transition duration-300 group-hover:scale-[1.02] lg:aspect-auto"
+                :alt="`${pub.title} — key figure`"
+                class="max-h-72 w-full object-contain transition duration-300 group-hover:scale-[1.02] lg:max-h-full"
                 loading="lazy"
               />
             </a>
