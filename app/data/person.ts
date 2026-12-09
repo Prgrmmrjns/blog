@@ -5,6 +5,7 @@ export const personSameAs = [
   "https://www.researchgate.net/profile/Jonas-Wolber-4",
   "https://www.youtube.com/@biomedical_ai_pc",
   "https://open.spotify.com/show/4NY4IgYQTLJefzkmRjG4ze",
+  "https://www.chess.com/member/jwolber",
 ];
 
 export function buildSiteGraphJsonLd(siteUrl: string) {

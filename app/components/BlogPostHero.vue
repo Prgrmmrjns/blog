@@ -2,7 +2,6 @@
 import BlogHeroAiEurope from "./BlogHeroAiEurope.vue";
 import BlogHeroBooks from "./BlogHeroBooks.vue";
 import BlogHeroCausalMl from "./BlogHeroCausalMl.vue";
-import BlogHeroCursidian from "./BlogHeroCursidian.vue";
 import BlogHeroGradientBoosting from "./BlogHeroGradientBoosting.vue";
 import BlogHeroHealthMonitoring from "./BlogHeroHealthMonitoring.vue";
 import BlogHeroJepaWorldModels from "./BlogHeroJepaWorldModels.vue";
@@ -18,7 +17,6 @@ const heroes: Record<string, Component> = {
   "xgboost-vs-lightgbm-vs-catboost": BlogHeroGradientBoosting,
   "health-monitoring-and-ml-in-diabetes-research": BlogHeroHealthMonitoring,
   "my-top-10-books-and-why-i-love-them": BlogHeroBooks,
-  "cursidian-cursor-obsidian-llm-wiki": BlogHeroCursidian,
   "spielfeld-bundesliga-tips-with-tabpfn": BlogHeroSpielfeld,
   "causal-and-interventional-ml": BlogHeroCausalMl,
   "jepa-and-world-models": BlogHeroJepaWorldModels,

@@ -79,29 +79,6 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
             </div>
           </div>
 
-          <div class="grid gap-3 sm:grid-cols-2">
-            <NuxtLink to="/research" class="neon-card neon-card-hover p-4">
-              <p class="font-mono text-[10px] font-bold uppercase tracking-wider text-teal dark:text-neon-cyan">{{ t("nav.research") }}</p>
-              <p class="mt-1 text-sm font-bold text-slate-900 dark:text-cream">3 Published Papers →</p>
-            </NuxtLink>
-            <NuxtLink to="/projects" class="neon-card neon-card-hover p-4">
-              <p class="font-mono text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-neon-lime">{{ t("nav.projects") }}</p>
-              <p class="mt-1 text-sm font-bold text-slate-900 dark:text-cream">Apps & OSS Tools →</p>
-            </NuxtLink>
-          </div>
-
-          <NuxtLink
-            to="/paper-club"
-            class="group flex items-center gap-4 rounded-2xl border border-neon-yellow/40 bg-lab-surface p-4 text-cream shadow-sm transition hover:-translate-y-0.5 sm:p-5"
-          >
-            <img src="/paper-club/logo.webp" alt="" class="h-16 w-16 shrink-0 rounded-full ring-2 ring-neon-yellow" width="64" height="64" />
-            <div class="min-w-0">
-              <p class="font-mono text-[10px] font-bold uppercase tracking-wider text-neon-yellow">{{ t("about.channel") }}</p>
-              <p class="mt-1 text-sm leading-snug text-cream/80">{{ t("about.channelText") }}</p>
-            </div>
-            <span class="ml-auto shrink-0 rounded-full bg-neon-yellow px-3 py-1.5 text-xs font-bold text-lab-bg">{{ t("about.channelCta") }} →</span>
-          </NuxtLink>
-
           <div class="neon-card p-4 sm:p-5">
             <p class="font-mono text-[10px] font-bold uppercase tracking-wider text-gold">{{ t("about.beyond") }}</p>
             <p class="mt-2 text-sm leading-relaxed text-slate-800 dark:text-cream/85 lg:text-[15px]">
@@ -111,7 +88,7 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
               {{ t("about.beyondP2") }}
             </p>
 
-            <div class="mt-3 flex flex-wrap gap-1.5">
+            <div class="mt-3 flex flex-wrap items-center gap-1.5">
               <span
                 v-for="hobby in hobbies"
                 :key="hobby"
@@ -119,6 +96,14 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
               >
                 {{ hobby }}
               </span>
+              <a
+                href="https://www.chess.com/member/jwolber"
+                target="_blank"
+                rel="me noopener noreferrer"
+                class="inline-flex items-center gap-1 rounded-full border border-emerald-600/35 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-800 transition hover:bg-emerald-500/20 dark:border-neon-lime/40 dark:bg-neon-lime/10 dark:text-neon-lime dark:hover:bg-neon-lime/20"
+              >
+                Chess.com (@jwolber) ↗
+              </a>
             </div>
           </div>
         </div>

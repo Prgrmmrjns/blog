@@ -40,7 +40,7 @@ export const projects: ProjectItem[] = [
     stack: ["FastAPI", "Next.js 15", "d3-force", "FSRS-4.5", "MCP App", "Obsidian"],
     image: "/projects/socratic-studio-graph.webp",
     githubUrl: "https://github.com/Prgrmmrjns/SocraticStudio",
-    relatedPosts: ["socratic-method-obsidian-graph-ai-research", "cursidian-cursor-obsidian-llm-wiki"],
+    relatedPosts: ["socratic-method-obsidian-graph-ai-research"],
     deepDive: {
       metrics: [
         { label: "MCP Bridge", value: "13 Local Tools" },
