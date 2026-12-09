@@ -108,79 +108,98 @@ const { siteUrl } = usePageSeo({
         <article
           v-for="pub in publications"
           :key="pub.id"
-          class="neon-card neon-card-hover p-6"
+          class="neon-card neon-card-hover overflow-hidden"
         >
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span class="rounded-full border border-teal/30 bg-teal/10 px-3 py-0.5 font-mono text-[11px] font-semibold text-teal dark:border-neon-cyan/40 dark:bg-neon-cyan/10 dark:text-neon-cyan">
-              {{ pub.statusLabel[locale] }}
-            </span>
-            <span class="font-mono text-xs text-slate-500 dark:text-cream/55">{{ pub.venue }} · {{ pub.year }}</span>
-          </div>
-
-          <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 dark:text-cream sm:text-2xl">
-            {{ pub.title }}
-          </h3>
-          <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-cream/55">{{ pub.authors }}</p>
-          <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-cream/75">
-            {{ pub.summary[locale] }}
-          </p>
-
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span
-              v-for="m in pub.metrics"
-              :key="m"
-              class="rounded-md border border-slate-200 bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] text-slate-700 dark:border-lab-line dark:bg-lab-bg dark:text-neon-lime"
-            >
-              {{ m }}
-            </span>
-            <span class="rounded-md border border-slate-200 bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] text-slate-600 dark:border-lab-line dark:bg-lab-bg dark:text-cream/65">
-              DOI: {{ pub.doi }}
-            </span>
-          </div>
-
-          <div class="mt-5 flex flex-wrap items-center gap-3">
+          <div class="grid lg:grid-cols-[0.82fr_1.18fr]">
             <a
+              v-if="pub.image"
               :href="pub.url"
               target="_blank"
               rel="noopener noreferrer"
-              class="rounded-full bg-teal px-4 py-1.5 text-xs font-bold text-white transition hover:opacity-90 dark:bg-neon-cyan dark:text-lab-bg"
+              class="group block overflow-hidden border-b border-slate-200 bg-lab-bg dark:border-lab-line lg:border-b-0 lg:border-r"
             >
-              {{ t("research.paperLink") }} ↗
+              <img
+                :src="pub.image"
+                :alt="`${pub.title} — graphical abstract`"
+                class="aspect-[16/10] h-full w-full object-cover transition duration-300 group-hover:scale-[1.02] lg:aspect-auto"
+                loading="lazy"
+              />
             </a>
-            <a
-              v-if="pub.github"
-              :href="pub.github"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="rounded-full border border-slate-300 px-4 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-teal dark:border-lab-line dark:text-cream dark:hover:border-neon-cyan"
-            >
-              {{ t("research.code") }} ↗
-            </a>
-            <button
-              type="button"
-              class="rounded-full border border-slate-300 px-3.5 py-1.5 font-mono text-[11px] text-slate-600 transition hover:border-teal dark:border-lab-line dark:text-cream/75 dark:hover:border-neon-yellow"
-              @click="openBibtex[pub.id] = !openBibtex[pub.id]; copyBibtex(pub.id, pub.bibtex)"
-            >
-              {{ copiedId === pub.id ? t("research.copiedBibtex") : t("research.copyBibtex") }}
-            </button>
-          </div>
 
-          <div v-if="pub.relatedPosts.length" class="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-3 dark:border-lab-line">
-            <span class="font-mono text-[11px] text-slate-500 dark:text-cream/45">{{ t("research.relatedPostsLabel") }}:</span>
-            <a
-              v-for="slug in pub.relatedPosts"
-              :key="slug"
-              :href="`/blog/${slug}`"
-              class="rounded-full bg-gold/10 px-2.5 py-0.5 text-xs font-semibold text-gold hover:underline"
-            >
-              {{ slug }} →
-            </a>
-          </div>
+            <div class="p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="rounded-full border border-teal/30 bg-teal/10 px-3 py-0.5 font-mono text-[11px] font-semibold text-teal dark:border-neon-cyan/40 dark:bg-neon-cyan/10 dark:text-neon-cyan">
+                  {{ pub.statusLabel[locale] }}
+                </span>
+                <span class="font-mono text-xs text-slate-500 dark:text-cream/55">{{ pub.venue }} · {{ pub.year }}</span>
+              </div>
 
-          <pre
-            v-if="openBibtex[pub.id]"
-            class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 font-mono text-xs text-neon-cyan dark:border-lab-line dark:bg-lab-bg"
-          >{{ pub.bibtex }}</pre>
+              <h3 class="mt-4 text-xl font-bold leading-snug text-slate-900 dark:text-cream sm:text-2xl">
+                {{ pub.title }}
+              </h3>
+              <p class="mt-1.5 text-xs font-medium text-slate-500 dark:text-cream/55">{{ pub.authors }}</p>
+              <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-cream/75">
+                {{ pub.summary[locale] }}
+              </p>
+
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span
+                  v-for="m in pub.metrics"
+                  :key="m"
+                  class="rounded-md border border-slate-200 bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] text-slate-700 dark:border-lab-line dark:bg-lab-bg dark:text-neon-lime"
+                >
+                  {{ m }}
+                </span>
+                <span class="rounded-md border border-slate-200 bg-slate-100 px-2.5 py-0.5 font-mono text-[11px] text-slate-600 dark:border-lab-line dark:bg-lab-bg dark:text-cream/65">
+                  DOI: {{ pub.doi }}
+                </span>
+              </div>
+
+              <div class="mt-5 flex flex-wrap items-center gap-3">
+                <a
+                  :href="pub.url"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-full bg-teal px-4 py-1.5 text-xs font-bold text-white transition hover:opacity-90 dark:bg-neon-cyan dark:text-lab-bg"
+                >
+                  {{ t("research.paperLink") }} ↗
+                </a>
+                <a
+                  v-if="pub.github"
+                  :href="pub.github"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-full border border-slate-300 px-4 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-teal dark:border-lab-line dark:text-cream dark:hover:border-neon-cyan"
+                >
+                  {{ t("research.code") }} ↗
+                </a>
+                <button
+                  type="button"
+                  class="rounded-full border border-slate-300 px-3.5 py-1.5 font-mono text-[11px] text-slate-600 transition hover:border-teal dark:border-lab-line dark:text-cream/75 dark:hover:border-neon-yellow"
+                  @click="openBibtex[pub.id] = !openBibtex[pub.id]; copyBibtex(pub.id, pub.bibtex)"
+                >
+                  {{ copiedId === pub.id ? t("research.copiedBibtex") : t("research.copyBibtex") }}
+                </button>
+              </div>
+
+              <div v-if="pub.relatedPosts.length" class="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-3 dark:border-lab-line">
+                <span class="font-mono text-[11px] text-slate-500 dark:text-cream/45">{{ t("research.relatedPostsLabel") }}:</span>
+                <a
+                  v-for="slug in pub.relatedPosts"
+                  :key="slug"
+                  :href="`/blog/${slug}`"
+                  class="rounded-full bg-gold/10 px-2.5 py-0.5 text-xs font-semibold text-gold hover:underline"
+                >
+                  {{ slug }} →
+                </a>
+              </div>
+
+              <pre
+                v-if="openBibtex[pub.id]"
+                class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 font-mono text-xs text-neon-cyan dark:border-lab-line dark:bg-lab-bg"
+              >{{ pub.bibtex }}</pre>
+            </div>
+          </div>
         </article>
       </div>
     </main>

@@ -88,7 +88,7 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
               {{ t("about.beyondP2") }}
             </p>
 
-            <div class="mt-3 flex flex-wrap items-center gap-1.5">
+            <div class="mt-3 flex flex-wrap gap-1.5">
               <span
                 v-for="hobby in hobbies"
                 :key="hobby"
@@ -96,14 +96,6 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
               >
                 {{ hobby }}
               </span>
-              <a
-                href="https://www.chess.com/member/jwolber"
-                target="_blank"
-                rel="me noopener noreferrer"
-                class="inline-flex items-center gap-1 rounded-full border border-emerald-600/35 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-800 transition hover:bg-emerald-500/20 dark:border-neon-lime/40 dark:bg-neon-lime/10 dark:text-neon-lime dark:hover:bg-neon-lime/20"
-              >
-                Chess.com (@jwolber) ↗
-              </a>
             </div>
           </div>
         </div>

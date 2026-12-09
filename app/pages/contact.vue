@@ -11,10 +11,19 @@ const hrefs = [
   "https://github.com/Prgrmmrjns",
   "https://www.researchgate.net/profile/Jonas-Wolber-4",
   "https://www.ukaachen.de/kliniken-institute/institut-fuer-digitale-allgemeinmedizin/ueber-uns/team/jonas-wolber/",
+  "https://www.chess.com/member/jwolber",
 ];
 
-const icons = ["/icons/youtube.svg", "/icons/spotify.svg", "/icons/linkedin.png", "/icons/github.png", "/icons/researchgate.png", "/icons/rwth.png"];
-const accents = ["gold", "teal", "teal", "gold", "teal", "gold"] as const;
+const icons = [
+  "/icons/youtube.svg",
+  "/icons/spotify.svg",
+  "/icons/linkedin.png",
+  "/icons/github.png",
+  "/icons/researchgate.png",
+  "/icons/rwth.png",
+  "/icons/chess.svg",
+];
+const accents = ["gold", "teal", "teal", "gold", "teal", "gold", "teal"] as const;
 
 const links = computed(() => {
   const items = tm<{ label: string; desc: string; tag: string }[]>("contact.links");

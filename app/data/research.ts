@@ -7,6 +7,7 @@ export interface Publication {
   year: string;
   summary: { en: string; de: string };
   metrics: string[];
+  image?: string;
   doi: string;
   url: string;
   github?: string;
@@ -38,6 +39,7 @@ export const publications: Publication[] = [
       de: "Analysiert klinische Endpunkte, Wearable- und CGM-Datenmodalitäten, Validierungslücken und Implementierungshürden in ML-Studien zum Fernmonitoring.",
     },
     metrics: ["Open Access (CC BY 4.0)", "Systematic Review", "Remote Monitoring ML"],
+    image: "/research/remote-monitoring-ga.webp",
     doi: "10.1186/s12911-026-03495-0",
     url: "https://doi.org/10.1186/s12911-026-03495-0",
     bibtex: `@article{wolber2026remotemonitoring,
@@ -64,6 +66,7 @@ export const publications: Publication[] = [
       de: "Verbindet multimodale LLM-Makronährstoffextraktion aus Essensfotos mit personalisierten mechanistischen Bézier-Absorptionskernen für Glukoseprognosen ohne mühsames manuelles Kohlenhydratzählen.",
     },
     metrics: ["D1NAMO & AZT1D cohorts", "Mechanistic Bézier kernels", "Multimodal LLMs"],
+    image: "/projects/glucovision-hero.webp",
     doi: "10.1016/j.jbi.2025.104945",
     url: "https://www.sciencedirect.com/science/article/pii/S1532046425001741",
     github: "https://github.com/Prgrmmrjns/Glucovision",
@@ -90,6 +93,7 @@ export const publications: Publication[] = [
       de: "Nutzt Particle Swarm Optimization zur Extraktion interpretierbarer epigenetischer Histon-Modifikationsmuster für die Genexpressionsprognose.",
     },
     metrics: ["Epigenetics", "Swarm Optimization", "Interpretable motifs"],
+    image: "/research/histone-pso-ga.webp",
     doi: "10.1093/bioinformatics/btaf033",
     url: "https://doi.org/10.1093/bioinformatics/btaf033",
     bibtex: `@article{paul2025histone,

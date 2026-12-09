@@ -207,6 +207,7 @@ export default {
       { label: "GitHub", desc: "Code, Repos & Projekte", tag: "Code" },
       { label: "ResearchGate", desc: "Papers & Publikationen", tag: "Publikationen" },
       { label: "Uniklinikum RWTH", desc: "Offizielles Institutsprofil", tag: "Institut" },
+      { label: "Chess.com", desc: "Fordere mich zu einer Partie heraus (@jwolber)", tag: "Schach" },
     ],
   },
   comments: {

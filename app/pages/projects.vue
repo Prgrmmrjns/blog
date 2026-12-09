@@ -1,11 +1,26 @@
 <script setup lang="ts">
-import { projects, type ProjectCategory } from "~/data/projects";
+import { projects, type ProjectCategory, type ProjectItem } from "~/data/projects";
 
 const { t, locale } = useLocale();
+const router = useRouter();
 const activeCategory = ref<"all" | ProjectCategory>("all");
 const expandedDeepDive = ref<Record<string, boolean>>({
   "socratic-studio": true,
 });
+
+function openProjectCard(proj: ProjectItem, event: MouseEvent) {
+  const target = event.target as HTMLElement | null;
+  if (target?.closest("a, button")) return;
+  if (proj.relatedPosts.length > 0) {
+    void router.push(`/blog/${proj.relatedPosts[0]}`);
+  } else if (proj.liveUrl) {
+    window.open(proj.liveUrl, "_blank", "noopener,noreferrer");
+  } else if (proj.githubUrl) {
+    window.open(proj.githubUrl, "_blank", "noopener,noreferrer");
+  } else if (proj.internalRoute) {
+    void router.push(proj.internalRoute);
+  }
+}
 
 const filters = computed(() => [
   { key: "all" as const, label: t("projects.allFilter") },
@@ -78,13 +93,14 @@ usePageSeo({
         <article
           v-for="proj in filteredProjects"
           :key="proj.id"
-          class="neon-card neon-card-hover flex flex-col overflow-hidden"
+          class="neon-card neon-card-hover group flex cursor-pointer flex-col overflow-hidden"
           :class="proj.deepDive ? 'md:col-span-2 lg:col-span-3' : ''"
+          @click="openProjectCard(proj, $event)"
         >
           <div :class="proj.deepDive ? 'grid lg:grid-cols-[1.05fr_1fr]' : 'flex flex-1 flex-col'">
             <div>
               <div v-if="proj.image" class="aspect-[16/10] w-full overflow-hidden border-b border-slate-200 bg-lab-bg dark:border-lab-line lg:h-full lg:aspect-auto">
-                <img :src="proj.image" :alt="proj.name" class="h-full w-full object-cover" loading="lazy" />
+                <img :src="proj.image" :alt="proj.name" class="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]" loading="lazy" />
               </div>
               <div
                 v-else

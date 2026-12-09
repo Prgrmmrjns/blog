@@ -21,6 +21,8 @@ function resolvePath(obj: Record<string, unknown>, path: string): string | undef
 export function useLocale() {
   const localeCookie = useCookie<Locale | undefined>("locale", {
     maxAge: 60 * 60 * 24 * 365,
+    path: "/",
+    sameSite: "lax",
   });
 
   const locale = useState<Locale>("locale", () => (localeCookie.value === "de" ? "de" : "en"));
@@ -47,7 +49,7 @@ export function useLocale() {
     localeCookie.value = next;
     if (import.meta.client) {
       document.documentElement.lang = next;
-      window.location.reload();
+      void refreshNuxtData();
     }
   }
 
