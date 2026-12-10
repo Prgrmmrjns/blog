@@ -28,7 +28,9 @@ const hobbies = computed(() => tm<string[]>("about.hobbies"));
           <img
             src="/profile.jpg"
             alt="Jonas Wolber"
-            class="h-52 w-40 shrink-0 rounded-2xl border-2 border-white object-cover object-top shadow-[0_0_40px_rgba(34,211,238,0.22)] dark:border-lab-line sm:h-60 sm:w-44 lg:h-72 lg:w-full"
+            width="1110"
+            height="1668"
+            class="aspect-[2/3] w-36 shrink-0 rounded-2xl border-2 border-white object-cover object-top shadow-[0_0_40px_rgba(34,211,238,0.22)] dark:border-lab-line sm:w-44 lg:w-full"
           />
           <div class="min-w-0 lg:text-left">
             <p class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-teal dark:text-neon-cyan">{{ t("about.label") }}</p>

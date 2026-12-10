@@ -17,6 +17,7 @@ export default defineNuxtConfig({
     "/projects": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/paper-club": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/blog": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/blog/cursidian-cursor-obsidian-llm-wiki": { redirect: { to: "/blog", statusCode: 301 } },
     "/blog/**": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/contact": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/blender/**": { headers: { "Cache-Control": "public, max-age=31536000, immutable" } },

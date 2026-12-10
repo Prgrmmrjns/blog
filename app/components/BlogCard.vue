@@ -27,6 +27,7 @@ function navigateHard(path: string) {
 <template>
   <a
     :href="to"
+    :rel="status === 'draft' ? 'nofollow' : undefined"
     class="group neon-card neon-card-hover flex flex-col overflow-hidden"
     @click.prevent="navigateHard(to)"
   >
