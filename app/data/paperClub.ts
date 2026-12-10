@@ -26,6 +26,22 @@ export type UpcomingEpisode = {
 
 export const episodes: Episode[] = [
   {
+    slug: "cellgemma",
+    title: "DeepMind's CellGemma Explained + Local Ollama Setup (It Exposed Hidden Cancer)",
+    youtubeId: "YO8RwS0iLxE",
+    date: "2026-12-10",
+    duration: "18:41",
+    thumbnail: "/paper-club/cellgemma.webp",
+    paper: {
+      cite: "Wang et al., Google DeepMind & UPenn 2026 (CellGemma)",
+      url: "https://deepmind.google/models/gemma/cellgemma/",
+    },
+    summary: {
+      en: "Most virtual-cell AI models lose to a dumb average. Google DeepMind's CellGemma (Gemma 4 · 4.5B, Apache 2.0) beat the empirical mean-shift baseline on 32/32 splits and identified a compound that exposed hidden thyroid tumors to CAR-T killing in a wet lab—plus a full local Ollama + Jupyter walkthrough.",
+      de: "Die meisten Virtual-Cell-Modelle verlieren gegen einen simplen Durchschnitt. Google DeepMinds CellGemma (Gemma 4 · 4,5B, Apache 2.0) schlägt die Mean-Shift-Baseline auf 32/32 Splits und fand im Labor einen Wirkstoff, der versteckte Schilddrüsentumoren für CAR-T-Zellen angreifbar machte—inklusive lokalem Ollama- & Jupyter-Tutorial.",
+    },
+  },
+  {
     slug: "threads",
     title: "Can AI Learn Cancer Without Human Labels?",
     youtubeId: "We5UsttvvXo",
@@ -44,16 +60,6 @@ export const episodes: Episode[] = [
 ];
 
 export const upcomingEpisodes: UpcomingEpisode[] = [
-  {
-    slug: "cellgemma",
-    title: "CellGemma: Local Single-Cell Perturbation Studio",
-    paper: "CellGemma + Local Ollama Tutorial",
-    tag: { en: "In Production · Ep. 2", de: "In Produktion · Folge 2" },
-    summary: {
-      en: "Breaking down how CellGemma predicts single-cell gene perturbation responses—plus a hands-on local Ollama tutorial.",
-      de: "Wie CellGemma Einzelzell-Perturbationsantworten vorhersagt—inklusive lokalem Ollama-Tutorial.",
-    },
-  },
   {
     slug: "ai-coscientist",
     title: "AI Co-Scientist: Accelerating Scientific Discovery",
