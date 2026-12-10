@@ -24,7 +24,15 @@ const heroes: Record<string, Component> = {
   "socratic-method-obsidian-graph-ai-research": BlogHeroSocraticGraph,
 };
 
+const heroImages: Record<string, { src: string; alt: string }> = {
+  "cellgemma-local-ollama-tutorial": {
+    src: "/paper-club/cellgemma.webp",
+    alt: "CellGemma — DeepMind's Virtual Cell Model & Local Ollama Setup",
+  },
+};
+
 const heroComponent = computed(() => heroes[props.slug] ?? null);
+const heroImage = computed(() => heroImages[props.slug] ?? null);
 </script>
 
 <template>
@@ -33,6 +41,18 @@ const heroComponent = computed(() => heroes[props.slug] ?? null);
     v-if="heroComponent"
     :compact="compact"
   />
+  <div
+    v-else-if="heroImage"
+    class="flex h-full w-full items-center justify-center bg-black"
+  >
+    <img
+      :src="heroImage.src"
+      :alt="heroImage.alt"
+      :class="compact ? 'h-full w-full object-cover' : 'h-full w-full max-w-5xl object-contain'"
+      width="1280"
+      height="720"
+    />
+  </div>
   <div
     v-else
     class="flex h-full w-full items-center justify-center bg-teal/10 text-4xl text-teal/40"

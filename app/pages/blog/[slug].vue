@@ -22,6 +22,7 @@ if (!post.value) {
 usePageSeo({
   title: () => `${post.value?.title ?? ""} — Jonas Wolber`,
   description: () => post.value?.excerpt ?? "",
+  image: () => post.value?.image,
   type: "article",
   noindex: () => post.value?.status === "draft",
   publishedTime: () => post.value?.date,

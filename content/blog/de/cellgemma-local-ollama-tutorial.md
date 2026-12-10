@@ -4,6 +4,7 @@ excerpt: "So installierst du Google DeepMinds CellGemma (google/cellgemma-e4b) l
 date: "2026-12-10"
 locale: de
 slug: cellgemma-local-ollama-tutorial
+image: /paper-club/cellgemma.webp
 status: published
 relatedProjects:
   - paper-club
