@@ -1,16 +1,16 @@
 <script setup lang="ts">
 const { t, tm } = useLocale();
 
-const { siteUrl } = usePageSeo({
+usePageSeo({
   title: () => t("about.title"),
   description: () => t("about.metaDescription"),
   image: "/profile.jpg",
   type: "profile",
-  jsonLd: () => ({
+  jsonLd: ({ siteUrl }) => ({
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    url: `${siteUrl.value}/about`,
-    mainEntity: { "@id": `${siteUrl.value}/#person` },
+    url: `${siteUrl}/about`,
+    mainEntity: { "@id": `${siteUrl}/#person` },
   }),
 });
 

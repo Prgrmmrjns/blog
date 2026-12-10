@@ -18,14 +18,14 @@ async function copyBibtex(id: string, bibtex: string) {
   }
 }
 
-const { siteUrl } = usePageSeo({
+usePageSeo({
   title: () => t("research.title"),
   description: () => t("research.metaDescription"),
   image: "/blender/pillar-research.webp",
-  jsonLd: () => ({
+  jsonLd: ({ siteUrl }) => ({
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    url: `${siteUrl.value}/research`,
+    url: `${siteUrl}/research`,
     name: t("research.title"),
     description: t("research.metaDescription"),
     mainEntity: {
@@ -39,7 +39,7 @@ const { siteUrl } = usePageSeo({
           datePublished: pub.year,
           sameAs: pub.url,
           identifier: `https://doi.org/${pub.doi}`,
-          author: { "@id": `${siteUrl.value}/#person` },
+          author: { "@id": `${siteUrl}/#person` },
           isPartOf: {
             "@type": "Periodical",
             name: pub.venue,

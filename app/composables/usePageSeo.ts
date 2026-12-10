@@ -1,5 +1,12 @@
 import type { MaybeRefOrGetter } from "vue";
 
+type JsonLdValue = Record<string, unknown> | Record<string, unknown>[] | null | undefined;
+
+interface PageSeoContext {
+  siteUrl: string;
+  canonicalUrl: string;
+}
+
 interface PageSeoOptions {
   title: MaybeRefOrGetter<string>;
   description: MaybeRefOrGetter<string>;
@@ -7,7 +14,7 @@ interface PageSeoOptions {
   type?: MaybeRefOrGetter<"website" | "profile" | "article">;
   noindex?: MaybeRefOrGetter<boolean>;
   publishedTime?: MaybeRefOrGetter<string | undefined>;
-  jsonLd?: MaybeRefOrGetter<Record<string, unknown> | Record<string, unknown>[] | null | undefined>;
+  jsonLd?: MaybeRefOrGetter<JsonLdValue> | ((ctx: PageSeoContext) => JsonLdValue);
 }
 
 export function usePageSeo(options: PageSeoOptions) {
@@ -50,7 +57,10 @@ export function usePageSeo(options: PageSeoOptions) {
   });
 
   useHead(() => {
-    const schema = toValue(options.jsonLd);
+    const schema =
+      typeof options.jsonLd === "function"
+        ? options.jsonLd({ siteUrl: siteUrl.value, canonicalUrl: canonicalUrl.value })
+        : toValue(options.jsonLd);
     return {
       link: [{ rel: "canonical", href: canonicalUrl.value }],
       ...(schema

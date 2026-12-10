@@ -19,13 +19,13 @@ if (!post.value) {
   throw createError({ statusCode: 404, statusMessage: t("blog.postNotFound") });
 }
 
-const { siteUrl, canonicalUrl } = usePageSeo({
+usePageSeo({
   title: () => `${post.value?.title ?? ""} — Jonas Wolber`,
   description: () => post.value?.excerpt ?? "",
   type: "article",
   noindex: () => post.value?.status === "draft",
   publishedTime: () => post.value?.date,
-  jsonLd: () => {
+  jsonLd: ({ siteUrl, canonicalUrl }) => {
     if (!post.value || post.value.status === "draft") return null;
     return {
       "@context": "https://schema.org",
@@ -33,9 +33,9 @@ const { siteUrl, canonicalUrl } = usePageSeo({
       headline: post.value.title,
       description: post.value.excerpt,
       datePublished: post.value.date,
-      url: canonicalUrl.value,
-      author: { "@id": `${siteUrl.value}/#person` },
-      publisher: { "@id": `${siteUrl.value}/#person` },
+      url: canonicalUrl,
+      author: { "@id": `${siteUrl}/#person` },
+      publisher: { "@id": `${siteUrl}/#person` },
     };
   },
 });
