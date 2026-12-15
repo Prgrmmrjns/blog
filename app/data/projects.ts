@@ -16,6 +16,7 @@ export interface ProjectItem {
   stack: string[];
   image?: string;
   liveUrl?: string;
+  liveLabel?: { en: string; de: string };
   githubUrl?: string;
   internalRoute?: string;
   relatedPosts: string[];
@@ -57,6 +58,46 @@ export const projects: ProjectItem[] = [
           "Split-PDF-Reader (Live-MCP-Pointer, Figure-Cropping, Intent-Zitate) kombiniert mit einem live wachsenden lokalen Graph und Notion-ähnlichem Markdown-Editor.",
           "Hebbsche Synapsen-Plastizität (45-Tage-Ebbinghaus-Decay + LTP/LTD) koppelt FSRS-4.5-Reviews und Quiz-Bewertungen direkt an die Kantenstärke im Wissensgraph.",
           "Nicht-destruktive Cross-Paper-Synthesematrizen aktualisieren sich automatisch beim Abschluss eines Papers oder per Shift+Click-Mehrfachauswahl im d3-force-Graph.",
+        ],
+      },
+    },
+  },
+  {
+    id: "paper-booth",
+    name: "Paper Booth",
+    category: "ai-tools",
+    accent: "cyan",
+    badge: { en: "Open Source · Antigravity Plugin", de: "Open Source · Antigravity-Plugin" },
+    tagline: {
+      en: "Local-first Antigravity MCP App studio for Manim science videos — teleprompter, Whisper sync, Ken Burns motion & automated assembly.",
+      de: "Local-first Antigravity-MCP-Studio für Manim-Wissenschaftsvideos — Teleprompter, Whisper-Sync, Ken-Burns-Motion & automatischer Videoschnitt.",
+    },
+    description: {
+      en: "Powers The Biomedical AI Paper Club with zero manual timeline editing: record mic or camera takes slide-by-slide inside Antigravity's side pane, slice Manim scenes at exact AST step boundaries, align animations to spoken anchor cues via local Whisper, apply continuous Ken Burns motion across holds, and assemble mastered 16:9 and 9:16 videos.",
+      de: "Betreibt The Biomedical AI Paper Club komplett ohne manuelle Timeline: Mikrofon- oder Kamera-Takes Folie für Folie im Antigravity-Side-Pane aufnehmen, Manim-Szenen exakt per AST schneiden, Animationen lokal per Whisper auf gesprochene Cues syncen und direkt fertige 16:9- sowie 9:16-Videos exportieren.",
+    },
+    stack: ["Python", "Manim", "MCP App", "Whisper", "FFmpeg", "Antigravity"],
+    image: "/projects/paper-booth.webp",
+    liveUrl: "https://www.youtube.com/@biomedical_ai_pc",
+    liveLabel: { en: "YouTube Channel", de: "YouTube-Kanal" },
+    githubUrl: "https://github.com/Prgrmmrjns/paper-booth",
+    relatedPosts: [],
+    deepDive: {
+      metrics: [
+        { label: "MCP App", value: "Side-Pane Studio" },
+        { label: "Sync", value: "Whisper + AST" },
+        { label: "Output", value: "16:9 & 9:16" },
+      ],
+      architecture: {
+        en: [
+          "Local studio server (booth.py + booth.html) embedded inside Antigravity via a zero-dependency stdio MCP App bridge.",
+          "AST-exact Manim partial slicing + single-slide draft hot-rendering (480p15 / 1080p30) pushed live over SSE.",
+          "Local Whisper anchor cue alignment, -18 LUFS audio mastering, PiP face overlays, and continuous subpixel Ken Burns holds.",
+        ],
+        de: [
+          "Lokaler Studio-Server (booth.py + booth.html), eingebettet in Antigravity über eine schlanke stdio-MCP-App.",
+          "AST-exaktes Schneiden von Manim-Partials sowie Single-Slide-Hot-Rendering (480p15 / 1080p30) live per SSE.",
+          "Lokales Whisper-Cue-Alignment, -18-LUFS-Audiomastering, PiP-Kamera-Overlays und flüssige Ken-Burns-Bewegung.",
         ],
       },
     },
@@ -105,17 +146,19 @@ export const projects: ProjectItem[] = [
     name: "Space Chess",
     category: "apps",
     accent: "pink",
-    badge: { en: "Strategy Game · 12×12", de: "Strategiespiel · 12×12" },
+    badge: { en: "3D Web Game · Live", de: "3D-Webspiel · Live" },
     tagline: {
-      en: "12×12 orbital fleet tactics with 5 civilizations, 3 AI levels & rated online play.",
-      de: "12×12-Flottentaktik mit 5 Zivilisationen, 3 KI-Stufen & gewertetem Online-Modus.",
+      en: "3D 12×12 educational cosmic chess with astrophysics & astrobiology quizzes, 5 civilizations & AI opponents.",
+      de: "3D-12×12-Weltraumschach mit Astrophysik- & Astrobiologie-Quizzes, 5 Zivilisationen & KI-Gegnern.",
     },
     description: {
-      en: "Every file starts occupied, the flagship must survive, and the sky shifts after every full turn. Built with local hot-seat, AI opponents, and Firebase-backed rated matches.",
-      de: "Jede Linie startet besetzt, das Flaggschiff muss überleben und das Spielfeld driftet nach jedem Zug. Mit lokalem Hot-Seat, KI-Gegnern und Firebase-Rangliste.",
+      en: "Command an orbital fleet across a 3D 12×12 cosmic board where stars, nebulae, and black holes reshape the battlefield—and real astrophysics & astrobiology quizzes unlock tactical advantages. Play solo against AI, local hot-seat, or online.",
+      de: "Führe eine Raumflotte über ein 3D-12×12-Spielfeld mit Sternen, Nebeln und Schwarzen Löchern — und löse echte Astrophysik- & Astrobiologie-Quizzes für taktische Vorteile. Spielbar gegen KI, lokal im Hot-Seat oder online.",
     },
-    stack: ["TypeScript", "Firebase", "Game AI", "Canvas / Web"],
+    stack: ["Three.js / 3D", "TypeScript", "Game AI", "Astrophysics Quizzes", "Vercel"],
     image: "/projects/space-chess-board.webp",
+    liveUrl: "https://space-chess-eight.vercel.app",
+    liveLabel: { en: "Play Live", de: "Live spielen" },
     githubUrl: "https://github.com/Prgrmmrjns/space_chess",
     relatedPosts: [],
   },

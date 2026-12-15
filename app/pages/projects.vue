@@ -172,7 +172,7 @@ usePageSeo({
                   rel="noopener noreferrer"
                   class="rounded-full bg-teal px-3.5 py-1.5 text-white transition hover:opacity-90 dark:bg-neon-cyan dark:text-lab-bg"
                 >
-                  {{ t("projects.liveDemo") }} ↗
+                  {{ proj.liveLabel ? proj.liveLabel[locale] : t("projects.liveDemo") }} ↗
                 </a>
                 <NuxtLink
                   v-else-if="proj.internalRoute"

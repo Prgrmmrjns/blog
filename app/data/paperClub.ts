@@ -3,6 +3,8 @@ export const channel = {
   youtube: "https://www.youtube.com/@biomedical_ai_pc",
   youtubeSubscribe: "https://www.youtube.com/@biomedical_ai_pc?sub_confirmation=1",
   spotify: "https://open.spotify.com/show/4NY4IgYQTLJefzkmRjG4ze",
+  github: "https://github.com/Prgrmmrjns/paper_club",
+  paperBoothGithub: "https://github.com/Prgrmmrjns/paper-booth",
 };
 
 export type Episode = {
@@ -25,6 +27,22 @@ export type UpcomingEpisode = {
 };
 
 export const episodes: Episode[] = [
+  {
+    slug: "openscientist",
+    title: "Is Vibe-Publishing the Next Big Thing? Inside OpenScientist",
+    youtubeId: "AUxkvXwubpA",
+    date: "2026-12-14",
+    duration: "9:43",
+    thumbnail: "/paper-club/openscientist.webp",
+    paper: {
+      cite: "Roberts et al., Nature Medicine 2026 (OpenScientist)",
+      url: "https://www.nature.com/articles/s41591-026-04808-6",
+    },
+    summary: {
+      en: "Can you really vibe-publish a scientific paper from a single prompt? A Nature Medicine study put OpenScientist (Apache 2.0) head-to-head against human researchers across Alzheimer's diagnostics, plasma proteomics survival, air-gapped local LLMs, negative controls, and a blinded clinical trial—while publishing all 93 runs, including the quiet failure modes.",
+      de: "Kann man wirklich ein ganzes Paper mit einem einzigen Prompt vibe-publishen? Eine Nature-Medicine-Studie testet OpenScientist (Apache 2.0) gegen menschliche Forschende in Alzheimer-Diagnostik, Proteomik, lokalen Offline-LLMs, Negativkontrollen und einer verblindeten klinischen Studie—inklusive aller 93 Runs und stiller Fehlerquellen.",
+    },
+  },
   {
     slug: "cellgemma",
     title: "DeepMind's CellGemma Explained + Local Ollama Setup (It Exposed Hidden Cancer)",
@@ -61,13 +79,13 @@ export const episodes: Episode[] = [
 
 export const upcomingEpisodes: UpcomingEpisode[] = [
   {
-    slug: "ai-coscientist",
-    title: "AI Co-Scientist: Accelerating Scientific Discovery",
-    paper: "Gottweis et al., Nature 2026",
-    tag: { en: "In Production · Ep. 3", de: "In Produktion · Folge 3" },
+    slug: "aidiva",
+    title: "aiDIVA: Hybrid AI for Rare Disease Diagnostics",
+    paper: "Boceck et al., npj Genomic Medicine 2026",
+    tag: { en: "In Production · Ep. 4", de: "In Produktion · Folge 4" },
     summary: {
-      en: "How a multi-agent hypothesis generation and tournament-ranking system proposes novel biomedical hypotheses—and what actually holds up in wet-lab validation.",
-      de: "Wie ein Multi-Agenten-System zur Hypothesengenerierung und Turnier-Bewertung neue biomedizinische Hypothesen vorschlägt—und was im Labor wirklich standhält.",
+      en: "Why combining Random Forests, transparent clinical rules, and local LLMs beats pure LLMs on rare-disease genome sequencing—reaching >93% top-3 accuracy on brand-new variants and solving 45 cold cases.",
+      de: "Warum die Kombination aus Random Forest, klinischen Regeln und lokalen LLMs reine LLMs bei seltenen Erbkrankheiten schlägt—mit >93 % Top-3-Trefferquote auf neuen Varianten und 45 gelösten Altfällen.",
     },
   },
 ];

@@ -37,6 +37,22 @@ usePageSeo({
               >
                 <img src="/icons/spotify.svg" alt="" class="h-5 w-5" /> {{ t("paperClub.spotify") }}
               </a>
+              <a
+                :href="channel.paperBoothGithub"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-3 text-sm font-bold text-cream transition hover:border-neon-cyan/60 hover:text-neon-cyan"
+              >
+                Paper Booth (Open Source) ↗
+              </a>
+              <a
+                :href="channel.github"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-3 text-sm font-bold text-cream/85 transition hover:border-neon-yellow/60 hover:text-neon-yellow"
+              >
+                Companion Code ↗
+              </a>
             </div>
           </div>
 
