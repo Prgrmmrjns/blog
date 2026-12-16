@@ -28,6 +28,22 @@ export type UpcomingEpisode = {
 
 export const episodes: Episode[] = [
   {
+    slug: "counterfactual-jepa",
+    title: "LLMs vs. World Models: Which AI Will Actually Treat Patients?",
+    youtubeId: "MgtP8dwmtx0",
+    date: "2026-12-16",
+    duration: "9:38",
+    thumbnail: "/paper-club/counterfactual-jepa.webp",
+    paper: {
+      cite: "LeCun 2022 · Brain/ECG/CGM/Clin-JEPA · LLM-JEPA · CWM (2024–2026)",
+      url: "https://arxiv.org/abs/2611.24778",
+    },
+    summary: {
+      en: "Chatbots like ChatGPT predict the next word. Yann LeCun calls them a dead end for physical reality and bets on JEPA—world models that predict in a compressed latent space instead of raw pixels. Explained from scratch (encoder, decoder, latent representation, predictor, loss & collapse), plus Brain-JEPA, ECG-JEPA, CGM-JEPA, Clin-JEPA, LLM-JEPA fusion, and three real clinical roadblocks.",
+      de: "Chatbots wie ChatGPT sagen das nächste Wort voraus. Yann LeCun hält das für eine Sackgasse für die reale Welt und setzt auf JEPA—Weltmodelle, die in einem kompakten latenten Raum statt Pixel für Pixel vorhersagen. Von Grund auf erklärt (Encoder, Decoder, latente Repräsentation, Prädiktor, Loss & Collapse), inklusive Brain-, ECG-, CGM- und Clin-JEPA, LLM-JEPA-Fusion und drei echten klinischen Hürden.",
+    },
+  },
+  {
     slug: "openscientist",
     title: "Is Vibe-Publishing the Next Big Thing? Inside OpenScientist",
     youtubeId: "AUxkvXwubpA",
@@ -82,7 +98,7 @@ export const upcomingEpisodes: UpcomingEpisode[] = [
     slug: "aidiva",
     title: "aiDIVA: Hybrid AI for Rare Disease Diagnostics",
     paper: "Boceck et al., npj Genomic Medicine 2026",
-    tag: { en: "In Production · Ep. 4", de: "In Produktion · Folge 4" },
+    tag: { en: "In Production · Ep. 5", de: "In Produktion · Folge 5" },
     summary: {
       en: "Why combining Random Forests, transparent clinical rules, and local LLMs beats pure LLMs on rare-disease genome sequencing—reaching >93% top-3 accuracy on brand-new variants and solving 45 cold cases.",
       de: "Warum die Kombination aus Random Forest, klinischen Regeln und lokalen LLMs reine LLMs bei seltenen Erbkrankheiten schlägt—mit >93 % Top-3-Trefferquote auf neuen Varianten und 45 gelösten Altfällen.",
