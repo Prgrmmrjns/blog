@@ -1,3 +1,5 @@
+import { createError, defineEventHandler, readBody, useRuntimeConfig } from "nuxt/server";
+
 const CHANNEL_DEFAULT = "D0BETM8FX0C";
 
 function field(value: unknown, max: number) {
@@ -9,7 +11,7 @@ function slackPlain(value: string) {
 }
 
 export default defineEventHandler(async (event) => {
-  const body = await readBody(event);
+  const body = await readBody<{ name?: unknown; email?: unknown; message?: unknown }>(event);
   const name = field(body?.name, 200);
   const email = field(body?.email, 200);
   const message = field(body?.message, 4000);
@@ -21,7 +23,7 @@ export default defineEventHandler(async (event) => {
     });
   }
 
-  const config = useRuntimeConfig();
+  const config = useRuntimeConfig(event);
   const token = config.slackBotToken;
   const channel = config.slackContactChannel || CHANNEL_DEFAULT;
   if (!token) {
@@ -36,19 +38,21 @@ export default defineEventHandler(async (event) => {
     slackPlain(message),
   ].join("\n");
 
-  const result = await $fetch<{ ok: boolean; error?: string }>("https://slack.com/api/chat.postMessage", {
+  const result = await fetch("https://slack.com/api/chat.postMessage", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${token}`,
       "Content-Type": "application/json; charset=utf-8",
     },
-    body: {
+    body: JSON.stringify({
       channel,
       text,
       unfurl_links: false,
       unfurl_media: false,
-    },
-  }).catch(() => null);
+    }),
+  })
+    .then((res) => res.json() as Promise<{ ok: boolean; error?: string }>)
+    .catch(() => null);
 
   if (!result?.ok) {
     console.error("contact slack", result?.error ?? "request failed");
