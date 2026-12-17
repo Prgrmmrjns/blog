@@ -93,15 +93,4 @@ export const episodes: Episode[] = [
   },
 ];
 
-export const upcomingEpisodes: UpcomingEpisode[] = [
-  {
-    slug: "aidiva",
-    title: "aiDIVA: Hybrid AI for Rare Disease Diagnostics",
-    paper: "Boceck et al., npj Genomic Medicine 2026",
-    tag: { en: "In Production · Ep. 5", de: "In Produktion · Folge 5" },
-    summary: {
-      en: "Why combining Random Forests, transparent clinical rules, and local LLMs beats pure LLMs on rare-disease genome sequencing—reaching >93% top-3 accuracy on brand-new variants and solving 45 cold cases.",
-      de: "Warum die Kombination aus Random Forest, klinischen Regeln und lokalen LLMs reine LLMs bei seltenen Erbkrankheiten schlägt—mit >93 % Top-3-Trefferquote auf neuen Varianten und 45 gelösten Altfällen.",
-    },
-  },
-];
+export const upcomingEpisodes: UpcomingEpisode[] = [];
