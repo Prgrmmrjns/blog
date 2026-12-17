@@ -29,7 +29,7 @@ export type UpcomingEpisode = {
 export const episodes: Episode[] = [
   {
     slug: "counterfactual-jepa",
-    title: "LLMs vs. World Models: Which AI Will Actually Treat Patients?",
+    title: "Yann LeCun's JEPA Explained: Why LLMs Can't Fix Medicine",
     youtubeId: "MgtP8dwmtx0",
     date: "2026-12-16",
     duration: "9:38",
