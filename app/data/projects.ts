@@ -73,8 +73,8 @@ export const projects: ProjectItem[] = [
       de: "Local-first Antigravity-MCP-Studio für Manim-Wissenschaftsvideos — Teleprompter, Whisper-Sync, Ken-Burns-Motion & automatischer Videoschnitt.",
     },
     description: {
-      en: "Powers The Biomedical AI Paper Club with zero manual timeline editing: record mic or camera takes slide-by-slide inside Antigravity's side pane, slice Manim scenes at exact AST step boundaries, align animations to spoken anchor cues via local Whisper, apply continuous Ken Burns motion across holds, and assemble mastered 16:9 and 9:16 videos.",
-      de: "Betreibt The Biomedical AI Paper Club komplett ohne manuelle Timeline: Mikrofon- oder Kamera-Takes Folie für Folie im Antigravity-Side-Pane aufnehmen, Manim-Szenen exakt per AST schneiden, Animationen lokal per Whisper auf gesprochene Cues syncen und direkt fertige 16:9- sowie 9:16-Videos exportieren.",
+      en: "Powers Biomedical AI on YouTube with zero manual timeline editing: record mic or camera takes slide-by-slide inside Antigravity's side pane, slice Manim scenes at exact AST step boundaries, align animations to spoken anchor cues via local Whisper, and assemble mastered 16:9 and 9:16 videos.",
+      de: "Betreibt Biomedical AI auf YouTube komplett ohne manuelle Timeline: Mikrofon- oder Kamera-Takes Folie für Folie im Antigravity-Side-Pane aufnehmen, Manim-Szenen exakt per AST schneiden, Animationen lokal per Whisper auf gesprochene Cues syncen und direkt fertige 16:9- sowie 9:16-Videos exportieren.",
     },
     stack: ["Python", "Manim", "MCP App", "Whisper", "FFmpeg", "Antigravity"],
     image: "/projects/paper-booth.webp",
@@ -178,13 +178,13 @@ export function resolveRelatedProject(id: string): RelatedProjectCard | null {
   if (id === "paper-club") {
     return {
       id: "paper-club",
-      name: "The Biomedical AI Paper Club",
+      name: "Biomedical AI",
       badge: { en: "Channel", de: "Kanal" },
       tagline: {
         en: "One new AI × Medicine paper per episode on YouTube & Spotify.",
         de: "Ein neues KI × Medizin-Paper pro Folge auf YouTube & Spotify.",
       },
-      to: "/paper-club",
+      to: "/biomedical-ai",
       accent: "pink",
     };
   }

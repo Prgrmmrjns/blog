@@ -6,7 +6,7 @@ const mobileOpen = ref(false);
 const links = computed(() => [
   { to: "/research", label: t("nav.research"), hard: false },
   { to: "/projects", label: t("nav.projects"), hard: false },
-  { to: "/paper-club", label: t("nav.paperClub"), hard: false },
+  { to: "/biomedical-ai", label: t("nav.paperClub"), hard: false },
   { to: "/blog", label: t("nav.blog"), hard: true },
   { to: "/about", label: t("nav.about"), hard: false },
 ]);

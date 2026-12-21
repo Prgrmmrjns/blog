@@ -15,7 +15,8 @@ export default defineNuxtConfig({
     "/about": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/research": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/projects": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
-    "/paper-club": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/biomedical-ai": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
+    "/paper-club": { redirect: { to: "/biomedical-ai", status: 301 } },
     "/blog": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
     "/blog/cursidian-cursor-obsidian-llm-wiki": { redirect: { to: "/blog", status: 301 } },
     "/blog/**": { headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400", Vary: "Cookie" } },
@@ -53,12 +54,12 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      title: "Jonas Wolber — Biomedical AI, Research, Apps & the Paper Club",
+      title: "Jonas Wolber — Biomedical AI, Research & Apps",
       meta: [
         {
           name: "description",
           content:
-            "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: hybrid biomedical ML, open-source tools, apps, and The Biomedical AI Paper Club.",
+            "Curiosity is All You Need. Jonas Wolber, doctoral researcher in Computational Biomedicine at RWTH Aachen: hybrid biomedical ML, open-source tools, apps, and Biomedical AI on YouTube.",
         },
         { name: "theme-color", content: "#0A0F1E" },
       ],

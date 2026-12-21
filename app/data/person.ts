@@ -23,7 +23,7 @@ export function buildSiteGraphJsonLd(siteUrl: string) {
         image: `${baseUrl}/profile.jpg`,
         jobTitle: "Doctoral Researcher in Computational Biomedicine",
         description:
-          "Doctoral researcher (Dr. rer. nat.) in Computational Biomedicine at RWTH Aachen University, working on hybrid biomedical machine learning, clinical AI, open-source tools, and The Biomedical AI Paper Club.",
+          "Doctoral researcher (Dr. rer. nat.) in Computational Biomedicine at RWTH Aachen University, working on hybrid biomedical machine learning, clinical AI, open-source tools, and Biomedical AI on YouTube.",
         affiliation: {
           "@type": "Organization",
           name: "Uniklinik RWTH Aachen — Institute for Digital General Medicine & Computational Biomedicine",
@@ -58,7 +58,7 @@ export function buildSiteGraphJsonLd(siteUrl: string) {
         name: "Jonas Wolber",
         alternateName: "Curiosity is All You Need",
         description:
-          "Personal website, research publications, apps, and The Biomedical AI Paper Club by Jonas Wolber.",
+          "Personal website, research publications, apps, and Biomedical AI by Jonas Wolber.",
         inLanguage: ["en", "de"],
         author: { "@id": `${baseUrl}/#person` },
         publisher: { "@id": `${baseUrl}/#person` },

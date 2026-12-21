@@ -1,4 +1,4 @@
-// The Biomedical AI Paper Club: channel links and episodes. Add new episodes at the top.
+// Biomedical AI: channel links and episodes. Add new episodes at the top.
 export const channel = {
   youtube: "https://www.youtube.com/@biomedical_ai_pc",
   youtubeSubscribe: "https://www.youtube.com/@biomedical_ai_pc?sub_confirmation=1",

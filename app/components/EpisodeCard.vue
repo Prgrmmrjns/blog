@@ -22,9 +22,9 @@ const date = computed(() =>
 
 <template>
   <article
-    class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-lg dark:border-white/10 dark:bg-[#161E31] dark:shadow-none"
+    class="group/card overflow-hidden rounded-2xl border border-white/10 bg-[#0E111A] shadow-xl transition hover:border-[#F5B82E]/35"
   >
-    <div class="relative aspect-video bg-navy">
+    <div class="relative aspect-video bg-black">
       <iframe
         v-if="playing"
         :src="embed"
@@ -40,47 +40,47 @@ const date = computed(() =>
         :aria-label="`${t('paperClub.play')}: ${episode.title}`"
         @click="playing = true"
       >
-        <img :src="episode.thumbnail" :alt="episode.title" class="h-full w-full object-cover" width="1280" height="720" />
-        <span class="absolute inset-0 bg-navy/0 transition group-hover:bg-navy/25" />
+        <img :src="episode.thumbnail" :alt="episode.title" class="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" width="1280" height="720" />
+        <span class="absolute inset-0 bg-black/15 transition group-hover:bg-black/30" />
         <span
-          class="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-hi text-navy shadow-xl ring-4 ring-navy/30 transition group-hover:scale-110"
+          class="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#F5B82E] text-[#0A0A0C] shadow-xl ring-4 ring-black/40 transition group-hover:scale-110"
           aria-hidden="true"
         >
-          <svg viewBox="0 0 24 24" class="ml-1 h-7 w-7" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z" /></svg>
+          <svg viewBox="0 0 24 24" class="ml-1 h-6 w-6" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z" /></svg>
         </span>
-        <span class="absolute bottom-3 right-3 rounded-md bg-navy/85 px-2 py-0.5 text-xs font-semibold text-cream">
+        <span class="absolute bottom-3 right-3 rounded-md bg-black/85 px-2 py-0.5 font-mono text-xs font-bold text-white">
           {{ episode.duration }}
         </span>
       </button>
     </div>
     <div class="p-5 sm:p-6">
-      <p class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-500 dark:text-cream/45">{{ date }}</p>
-      <h3 class="mt-1.5 font-bold leading-snug text-gray-900 dark:text-cream" :class="large ? 'text-2xl' : 'text-xl'">
+      <p class="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">{{ date }}</p>
+      <h3 class="mt-1.5 font-bold leading-snug text-white" :class="large ? 'text-2xl' : 'text-lg'">
         {{ episode.title }}
       </h3>
-      <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-cream/60" :class="large ? '' : 'line-clamp-3'">
+      <p class="mt-2 text-sm leading-relaxed text-slate-300" :class="large ? '' : 'line-clamp-3'">
         {{ summary }}
       </p>
-      <p class="mt-3 text-xs text-gray-500 dark:text-cream/45">
+      <p class="mt-3 font-mono text-xs text-slate-400">
         {{ t("paperClub.paper") }}:
-        <a :href="episode.paper.url" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-teal dark:hover:text-mint">{{ episode.paper.cite }}</a>
+        <a :href="episode.paper.url" target="_blank" rel="noopener noreferrer" class="text-[#F5B82E]/90 underline underline-offset-2 hover:text-[#F5B82E]">{{ episode.paper.cite }}</a>
       </p>
       <div class="mt-4 flex flex-wrap gap-2">
         <a
           :href="watchUrl"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 rounded-full bg-pen px-4 py-2 text-sm font-semibold text-white transition hover:brightness-110"
+          class="inline-flex items-center gap-2 rounded-full bg-[#F5B82E] px-4 py-1.5 text-xs font-bold text-[#0A0A0C] transition hover:brightness-110"
         >
-          <img src="/icons/youtube.svg" alt="" class="h-4 w-4 rounded-sm bg-white" /> {{ t("paperClub.watch") }}
+          <img src="/icons/youtube.svg" alt="" class="h-3.5 w-3.5 rounded-sm bg-white p-0.5" /> {{ t("paperClub.watch") }}
         </a>
         <a
           :href="channel.spotify"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 rounded-full border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-800 transition hover:border-check hover:text-check dark:border-white/15 dark:text-cream"
+          class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-semibold text-slate-200 transition hover:border-emerald-400/60 hover:text-emerald-300"
         >
-          <img src="/icons/spotify.svg" alt="" class="h-4 w-4" /> {{ t("paperClub.listen") }}
+          <img src="/icons/spotify.svg" alt="" class="h-3.5 w-3.5" /> {{ t("paperClub.listen") }}
         </a>
       </div>
     </div>

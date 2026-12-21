@@ -43,8 +43,8 @@ const labNodes: LabNodeMeta[] = [
     id: "Node_PaperClub",
     color: "#FF3D7F",
     badgeClass: "border-neon-pink/40 bg-neon-pink/10 text-neon-pink",
-    route: "/paper-club",
-    title: { en: "The Biomedical AI Paper Club", de: "The Biomedical AI Paper Club" },
+    route: "/biomedical-ai",
+    title: { en: "Biomedical AI", de: "Biomedical AI" },
     subtitle: {
       en: "One fresh paper per episode on YouTube & Spotify: the claim, the mechanism, the receipts, and the catch.",
       de: "Ein neues Paper pro Folge auf YouTube & Spotify: Behauptung, Mechanismus, Belege und der Haken.",
