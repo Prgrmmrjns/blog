@@ -28,6 +28,22 @@ export type UpcomingEpisode = {
 
 export const episodes: Episode[] = [
   {
+    slug: "claude-conjectures",
+    title: "Claude Just Found a Possible 23rd Amino Acid (Claude Conjectures Explained)",
+    youtubeId: "nrBFilfVkcE",
+    date: "2026-12-21",
+    duration: "16:19",
+    thumbnail: "/paper-club/claude-conjectures.webp",
+    paper: {
+      cite: "Yoon et al., Anthropic Dec 2026 (Claude Conjectures)",
+      url: "https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena",
+    },
+    summary: {
+      en: "Textbooks teach 20 standard amino acids (plus 2 rare extras, the last found in 2002). When Anthropic turned Claude agent swarms loose on 600B bases of public DNA, RNA, and 2.6T 3D protein alignments, they uncovered 270 biological conjectures—including a possible 23rd amino acid, microbes splicing 1-letter exons, hidden shark smell receptors, and 4 early wet-lab wins (Ebg, FRIDGE, corals, and inteins).",
+      de: "Lehrbücher kennen 20 Standard-Aminosäuren (plus 2 seltene Ausnahmen, zuletzt 2002 entdeckt). Als Anthropic Claude-Agentenschwärme ohne starre Annahmen auf öffentliche DNA-, RNA- und 3D-Proteindaten losließ, fanden sie 270 biologische Konjekturen—darunter eine mögliche 23. Aminosäure, 1-Buchstaben-Splicing, versteckte Hai-Geruchsrezeptoren und 4 erste Labor-Bestätigungen.",
+    },
+  },
+  {
     slug: "counterfactual-jepa",
     title: "Yann LeCun's JEPA Explained: Why LLMs Can't Fix Medicine",
     youtubeId: "MgtP8dwmtx0",
